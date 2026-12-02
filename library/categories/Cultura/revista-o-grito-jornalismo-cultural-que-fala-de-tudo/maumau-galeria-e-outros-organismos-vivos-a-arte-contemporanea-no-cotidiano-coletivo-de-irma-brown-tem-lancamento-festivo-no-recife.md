@@ -1,0 +1,53 @@
++++
+title = "‘Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo’’, de Irma Brown, tem lançamento festivo no Recife"
+description = "O melhor e maior auê desta quinta-feira 3 de dezembro no Recife será sem dúvida o lançamento do livro Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo, de autoria da artista visual, pesquisadora, fundadora e gestora da Maumau Irma Brown, Locali"
+date = "2026-11-30T19:52:18Z"
+url = "https://revistaogrito.com/maumau-galeria-e-outros-organismos-vivos-a-arte-contemporanea-no-cotidiano-coletivo-de-irma-brown-tem-lancamento-festivo-no-recife/"
+author = "Alexandre Figueirôa"
+text = ""
+lastupdated = "2026-12-01T09:04:09.451262938Z"
+seen = true
++++
+
+O melhor e maior auê desta quinta-feira 3 de dezembro no Recife será sem dúvida o lançamento do livro *Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo*, de autoria da artista visual, pesquisadora, fundadora e gestora da Maumau Irma Brown, 
+
+Localizada na Rua Nicarágua, no bairro do Espinheiro, e mantida de forma independente e comunitária, a Maumau Galeria é residência, galeria, ateliê, teatro, escola, bar, pista de dança e se tornou um dos pontos de encontro e de difusão da arte mais relevantes da cidade.
+
+Para contar a história da galeria, Brown reuniu textos seus e depoimentos de 13 artistas que integram e/ou integraram esse organismo. No livro vamos encontrar fatos, fotos e gravuras que permeiam a trajetória do espaço que por todos esses anos fomentou e abrigou projetos cujo destaque são os processos de criação coletiva.
+
+<img decoding="async" width="824" height="1024" data-attachment-id="203092" data-permalink="https://revistaogrito.com/maumau-galeria-e-outros-organismos-vivos-a-arte-contemporanea-no-cotidiano-coletivo-de-irma-brown-tem-lancamento-festivo-no-recife/img_2755/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-scaled.jpeg" data-orig-size="2061,2560" data-comments-opened="0" data-image-title="IMG_2755" data-image-description="" data-image-caption="" data-large-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-824x1024.jpeg" loading="lazy" src="https://controle.revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-824x1024.jpeg" alt="IMG 2755" class="wp-image-203092" srcset="https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-824x1024.jpeg 824w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-242x300.jpeg 242w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-81x100.jpeg 81w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-833x1035.jpeg 833w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-1237x1536.jpeg 1237w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-1649x2048.jpeg 1649w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-321x399.jpeg 321w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-798x991.jpeg 798w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2755-1428x1774.jpeg 1428w" sizes="auto, (max-width: 824px) 100vw, 824px">\<img decoding="async" width="824" height="1024" data-attachment-id="203092" data-permalink="https://revistaogrito.com/maumau-galeria-e-outros-organismos-vivos-a-arte-contemporanea-no-cotidiano-coletivo-de-irma-brown-tem-lancamento-festivo-no-recife/img\_2755/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-scaled.jpeg" data-orig-size="2061,2560" data-comments-opened="0" data-image-title="IMG\_2755" data-image-description="" data-image-caption="" data-large-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-824x1024.jpeg" src="https://controle.revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-824x1024.jpeg" alt="IMG 2755" class="wp-image-203092" srcset="https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-824x1024.jpeg 824w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-242x300.jpeg 242w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-81x100.jpeg 81w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-833x1035.jpeg 833w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-1237x1536.jpeg 1237w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-1649x2048.jpeg 1649w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-321x399.jpeg 321w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-798x991.jpeg 798w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2755-1428x1774.jpeg 1428w" sizes="(max-width: 824px) 100vw, 824px" /\>Livro mostra como a Maumau é teatro, escola, galeria, ateliê e ponto de convergência de artistas independentes do Recife. (Foto: Reprodução/Maumau Galeria)
+
+A escrita de Irma percorre a precariedade dos modos contemporâneos de trabalho na esfera da arte e cultura, a vulnerabilidade da mulher que acumula o cuidado e a profissão como obrigações e os limites impostos pela sociedade patriarcal decadente em que vivemos. Debruça-se também sobre outras questões da cultura urbana, como a resistência à especulação imobiliária, tudo isso entrelaçado com a própria história íntima da artista, em um retrato corajoso e cru, como a arte que alimenta a galeria.
+
+O livro é uma publicação da editora Propágulo, com 256 páginas, e será lançado também em São Paulo, na Casa do Povo, sábado, 5 de dezembro, e no espaço de arte Tarântula, quinta-feira 10 de dezembro. No Rio de Janeiro, ocorre um lançamento na Casa Comadre, domingo, 13 de dezembro e em Brasília será na Livraria Sebinho, dia 02 de janeiro. A publicação tem distribuição gratuita para gestores/as de espaços e coletivos de arte, bibliotecas e universidades. 
+
+<img decoding="async" width="1024" height="1011" data-attachment-id="203102" data-permalink="https://revistaogrito.com/maumau-galeria-e-outros-organismos-vivos-a-arte-contemporanea-no-cotidiano-coletivo-de-irma-brown-tem-lancamento-festivo-no-recife/screenshot-93/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796.jpg" data-orig-size="1098,1084" data-comments-opened="0" data-image-title="Screenshot" data-image-description="" data-image-caption="<p>Screenshot</p>
+" data-large-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-1024x1011.jpg" loading="lazy" src="https://controle.revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-1024x1011.jpg" alt="IMG 2796" class="wp-image-203102" srcset="https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-1024x1011.jpg 1024w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-300x296.jpg 300w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-100x100.jpg 100w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-833x822.jpg 833w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-321x317.jpg 321w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796-798x788.jpg 798w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG_2796.jpg 1098w" sizes="auto, (max-width: 1024px) 100vw, 1024px">\<img decoding="async" width="1024" height="1011" data-attachment-id="203102" data-permalink="https://revistaogrito.com/maumau-galeria-e-outros-organismos-vivos-a-arte-contemporanea-no-cotidiano-coletivo-de-irma-brown-tem-lancamento-festivo-no-recife/screenshot-93/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796.jpg" data-orig-size="1098,1084" data-comments-opened="0" data-image-title="Screenshot" data-image-description="" data-image-caption="&lt;p&gt;Screenshot&lt;/p&gt; " data-large-file="https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-1024x1011.jpg" src="https://controle.revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-1024x1011.jpg" alt="IMG 2796" class="wp-image-203102" srcset="https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-1024x1011.jpg 1024w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-300x296.jpg 300w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-100x100.jpg 100w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-833x822.jpg 833w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-321x317.jpg 321w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796-798x788.jpg 798w, https://revistaogrito.com/wp-content/uploads/2026/11/IMG\_2796.jpg 1098w" sizes="(max-width: 1024px) 100vw, 1024px" /\>Além do lançamento festivo na Maumau, livro será lançado no Rio de Janeiro e em São Paulo. (Foto: Pri’s Ribeiro/Maumau Galeria)
+
+O lançamento do livro *Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo* é uma realização da Fundação de Cultura da Cidade do Recife, da Secretaria Municipal de Cultura, da Prefeitura do Recife, da Secretaria Estadual de Cultura e do Governo de Pernambuco por meio do Sistema Nacional de Cultura e da Política Nacional Aldir Blanc de Fomento à Cultura do Ministério da Cultura do Governo do Brasil.
+
+**Serviço**
+
+Lançamento *Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo*
+
+Editora Propágulo, 256 páginas, 2026
+
+**03/12,** Recife – Maumau Galeria (Rua Nicarágua, 173, Espinheiro)
+
+Horário 20h
+
+O evento terá uma conversa com Irma Brown, com acessibilidade em Libras. Bebidas e comidas da Cervejaria artesanal Turvalina e Dhuzati Antiespecista. 
+
+**05/12**, São Paulo – Casa do Povo, dentro do Nossa Voz (Rua Três Rios, 252, Bom Retiro) 
+
+Horário das 17h às 20h – lançamento em conjunto com a edição #1026 da publicação Nossa Voz (participação da Roda de Código, coletivo residente na Casa do Povo e da artista Raphaela Melsohn).
+
+**10/12,** São Paulo – Tarântula (Rua Barra Funda, 759, Barra Funda) 
+
+Horário 19h – Conversa com Beatriz Toledo, Diana Rietveld, Irma Brown e Wallace Masuko. Som, Gigante César).
+
+**13/12,** Rio de Janeiro – Casa Comadre (Rua Maria Eugênia, 177, Humaitá)
+
+**02/01**, Brasília – Livraria Sebinho (BL C – Comércio Local Norte 406, Lj 44 Asa Norte)
+
+O post [‘Maumau Galeria e Outros Organismos Vivos: A Arte Contemporânea no Cotidiano Coletivo’’, de Irma Brown, tem lançamento festivo no Recife](https://revistaogrito.com/maumau-galeria-e-outros-organismos-vivos-a-arte-contemporanea-no-cotidiano-coletivo-de-irma-brown-tem-lancamento-festivo-no-recife/) apareceu primeiro em [Revista O Grito! — Jornalismo cultural que fala de tudo](https://revistaogrito.com).
