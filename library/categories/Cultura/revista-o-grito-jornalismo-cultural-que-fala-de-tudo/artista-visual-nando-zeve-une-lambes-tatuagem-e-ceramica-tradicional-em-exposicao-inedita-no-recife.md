@@ -1,0 +1,40 @@
++++
+title = "Artista visual Nando Zevê une lambes, tatuagem e cerâmica tradicional em exposição inédita no Recife"
+description = "Como numa música de Lia de Itamaracá, em que o mar ajuda a compor a melodia da ciranda, a nova exposição de Nando Zevê pretende evocar o sonho para nossa realidade de concreto, nos fazendo submergir em um mar de peixes multicoloridos. Marcada para o dia 5 de dezembro de 2026, a e"
+date = "2026-12-02T15:18:48Z"
+url = "https://revistaogrito.com/artista-visual-nando-zeve-une-lambes-tatuagem-e-ceramica-tradicional-em-exposicao-inedita-no-recife/"
+author = "Revista O Grito!"
+text = ""
+lastupdated = "2026-12-06T21:58:19.744605066Z"
+seen = true
++++
+
+Como numa música de Lia de Itamaracá, em que o mar ajuda a compor a melodia da ciranda, a nova exposição de **[Nando Zevê](https://revistaogrito.com/assunto/nando-zeve/)** pretende evocar o sonho para nossa realidade de concreto, nos fazendo submergir em um mar de peixes multicoloridos. Marcada para o dia 5 de dezembro de 2026, a exposição “Peixada do Nando” representa o marco zero do lançamento oficial das primeiras peças tridimensionais em cerâmica do artista.
+
+Iniciado originalmente em dezembro de 2012, no Recife, o projeto nasceu ancorado nas lembranças das férias em que Nando, ainda criança, acompanhava o pai em pescarias e criava intimidade com os seres do mar do litoral norte do estado. As vivências marítimas converteram-se em uma poética visual autoral de peixes com contornos expressivos e cores vibrantes, que primeiro estamparam as ruas em cartazes de lambes, migraram para a pele através da tatuagem e, agora, ganham relevo físico – a partir da orientação de um mestre da cultura popular pernambucana.
+
+* **[Veja mais de artes visuais](https://revistaogrito.com/artes-visuais/)**
+* **[Descubra nossa página de livros](https://revistaogrito.com/livros/)**
+
+O grande destaque desta nova fase é a transição do plano para o tridimensional, impulsionada por um sonho em que Nando Zevê imaginou uma galeria preenchida por esculturas de peixes multicoloridos. Para dar forma física a essa visão onírica, retomando o tema após uma década, Nando buscou fincar raízes na tradição da cerâmica popular de Pernambuco.
+
+Desde abril de 2026, o artista cumpre um processo rigoroso de imersão na cerâmica artística. Para dominar as técnicas e processamentos do barro, Zevê conta com a orientação e a mentoria de **Mestre Vando**, renomado oleiro tradicional radicado no bairro de Ouro Preto, em Olinda. A parceria cimenta um potente intercâmbio cultural: de um lado, a urgência contemporânea da arte urbana; do outro, a sabedoria ancestral do barro moldado pelas mãos de um mestre artesão pernambucano.
+
+<img decoding="async" width="1024" height="683" data-attachment-id="203174" data-permalink="https://revistaogrito.com/artista-visual-nando-zeve-une-lambes-tatuagem-e-ceramica-tradicional-em-exposicao-inedita-no-recife/ste58744/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-scaled.jpg" data-orig-size="2560,1707" data-comments-opened="0" data-image-title="STE58744" data-image-description="" data-image-caption="" data-large-file="https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1024x683.jpg" loading="lazy" src="https://controle.revistaogrito.com/wp-content/uploads/2026/12/STE58744-1024x683.jpg" alt="STE58744" class="wp-image-203174" srcset="https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1024x683.jpg 1024w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-300x200.jpg 300w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-100x67.jpg 100w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-833x555.jpg 833w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1536x1024.jpg 1536w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-360x240.jpg 360w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-398x265.jpg 398w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-2048x1365.jpg 2048w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1155x770.jpg 1155w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-798x532-1.jpg 798w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1183x789.jpg 1183w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-321x214.jpg 321w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1428x952.jpg 1428w" sizes="auto, (max-width: 1024px) 100vw, 1024px">\<img decoding="async" width="1024" height="683" data-attachment-id="203174" data-permalink="https://revistaogrito.com/artista-visual-nando-zeve-une-lambes-tatuagem-e-ceramica-tradicional-em-exposicao-inedita-no-recife/ste58744/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-scaled.jpg" data-orig-size="2560,1707" data-comments-opened="0" data-image-title="STE58744" data-image-description="" data-image-caption="" data-large-file="https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1024x683.jpg" src="https://controle.revistaogrito.com/wp-content/uploads/2026/12/STE58744-1024x683.jpg" alt="STE58744" class="wp-image-203174" srcset="https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1024x683.jpg 1024w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-300x200.jpg 300w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-100x67.jpg 100w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-833x555.jpg 833w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1536x1024.jpg 1536w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-360x240.jpg 360w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-398x265.jpg 398w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-2048x1365.jpg 2048w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1155x770.jpg 1155w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-798x532-1.jpg 798w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1183x789.jpg 1183w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-321x214.jpg 321w, https://revistaogrito.com/wp-content/uploads/2026/12/STE58744-1428x952.jpg 1428w" sizes="(max-width: 1024px) 100vw, 1024px" /\>Foto: Anderson Stevens/Divulgação
+
+Com passagens e pegadas marcadas por Olinda, Recife, Bezerros, Garanhuns e o litoral do estado, Nando Zevê reafirma, com “Peixada do Nando”, a força de uma autoria genuinamente pernambucana, que dialoga com o público nas galerias, nos muros da cidade, nos corpos e, agora, na solidez da cerâmica.
+
+* **Leia mais:** [Recife ganha pré-estreia do premiado filme cearense “Fiz um foguete imaginando que você vinha”](https://revistaogrito.com/recife-ganha-pre-estreia-do-premiado-filme-cearense-fiz-um-foguete-imaginando-que-voce-vinha/)
+
+**Programação de Lançamento**
+
+A abertura oficial acontece a partir das 14h, dentro da Confra Boitatá, no Ateliê Boitatá, localizado na Rua Conselheiro Nabuco, 517, Casa Amarela. Além da Peixada do Nando, o evento contará com a exibição exclusiva de um filme curta-metragem criado e protagonizado pelas crianças participantes dos atendimentos de arteterapia do ateliê, que também farão uma apresentação de performances musicais e artísticas. A tarde será embalada por discotecagem ao vivo sob o comando do DJ A Todo Custo, acompanhada por estação de chopp artesanal, opções de tira-gosto e bebidas.
+
+**Serviço:**
+
+Lançamento da exposição “Peixada do Nando”   
+Quando: 5 de dezembro de 2026   
+Onde: Ateliê Boitatá – Rua Conselheiro Nabuco, 517, Casa Amarela, Recife   
+Gratuito e aberto ao público
+
+O post [Artista visual Nando Zevê une lambes, tatuagem e cerâmica tradicional em exposição inédita no Recife](https://revistaogrito.com/artista-visual-nando-zeve-une-lambes-tatuagem-e-ceramica-tradicional-em-exposicao-inedita-no-recife/) apareceu primeiro em [Revista O Grito! — Jornalismo cultural que fala de tudo](https://revistaogrito.com).

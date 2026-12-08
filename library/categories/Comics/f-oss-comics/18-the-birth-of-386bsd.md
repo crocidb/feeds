@@ -6,7 +6,7 @@ url = "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/"
 author = "Joone Hur"
 text = ""
 lastupdated = "2026-12-01T09:04:08.257162339Z"
-seen = false
+seen = true
 +++
 
 William and Lynne Jolitz port BSD Unix to the Intel 386, share their work in Dr. Dobb's Journal, and help lay the foundations for FreeBSD and NetBSD.

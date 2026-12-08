@@ -6,7 +6,7 @@ url = "https://fosscomics.com/posts/17.%20Lions'%20Commentary%20on%20Unix/"
 author = "Joone Hur"
 text = ""
 lastupdated = "2026-12-01T09:04:08.258414864Z"
-seen = false
+seen = true
 +++
 
 How John Lions' Unix lecture notes became an underground classic, and finally made it into print.
