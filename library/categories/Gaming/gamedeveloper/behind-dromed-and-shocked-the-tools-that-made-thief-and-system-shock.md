@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-t
 author = "David Lightbown"
 text = ""
 lastupdated = "2026-12-06T21:58:18.983071662Z"
-seen = false
+seen = true
 +++
 

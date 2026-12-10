@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/console/xbox-outlines-new-developer-initiat
 author = "Imran Khan"
 text = ""
 lastupdated = "2026-12-06T21:58:18.972162887Z"
-seen = false
+seen = true
 +++
 

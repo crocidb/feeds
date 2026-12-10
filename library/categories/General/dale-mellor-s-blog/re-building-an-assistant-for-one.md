@@ -6,10 +6,10 @@ url = "https://khleedril.org/blog/2026-11-29--an-assistant-for-one.html"
 author = "Dale Mellor"
 text = ""
 lastupdated = "2026-12-01T09:04:08.951438836Z"
-seen = false
+seen = true
 +++
 
- computing
+computing
 
 Re: Building an Assistant for One
 ==========

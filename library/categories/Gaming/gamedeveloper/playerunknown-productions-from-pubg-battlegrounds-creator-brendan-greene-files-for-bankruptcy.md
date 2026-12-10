@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/business/playerunknown-productions-from-pub
 author = "Imran Khan"
 text = ""
 lastupdated = "2026-12-06T21:58:18.967748656Z"
-seen = false
+seen = true
 +++
 

@@ -6,7 +6,7 @@ url = "http://ratfactor.com/cards/hello-baochip"
 author = "Dave Gauer"
 text = ""
 lastupdated = "2026-11-19T14:05:17.964578071Z"
-seen = false
+seen = true
 +++
 
 A new computer came in the mail today...

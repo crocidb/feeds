@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedi
 author = "Imran Khan"
 text = ""
 lastupdated = "2026-12-06T21:58:18.979137808Z"
-seen = false
+seen = true
 +++
 

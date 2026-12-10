@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-t
 author = "Bryant Francis"
 text = ""
 lastupdated = "2026-12-06T21:58:18.977817144Z"
-seen = false
+seen = true
 +++
 

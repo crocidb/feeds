@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/production/activision-qa-testers-win-a-vict
 author = "Imran Khan"
 text = ""
 lastupdated = "2026-12-06T21:58:18.970502355Z"
-seen = false
+seen = true
 +++
 

@@ -6,7 +6,7 @@ url = "https://ratfactor.com/tools/timerseq.html"
 author = "Dave Gauer"
 text = ""
 lastupdated = "2026-11-19T14:05:17.912240268Z"
-seen = false
+seen = true
 +++
 
 I've finished a new tool to add to the site - I made this one to "do the counting" for my daily physical therapy exercises...

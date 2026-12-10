@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-g
 author = "Bryant Francis"
 text = ""
 lastupdated = "2026-12-06T21:58:18.973520552Z"
-seen = false
+seen = true
 +++
 

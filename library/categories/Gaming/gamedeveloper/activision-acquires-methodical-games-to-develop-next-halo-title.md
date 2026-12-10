@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/business/activision-acquires-methodical-gam
 author = "Imran Khan"
 text = ""
 lastupdated = "2026-12-06T21:58:18.969287470Z"
-seen = false
+seen = true
 +++
 
