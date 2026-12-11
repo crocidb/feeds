@@ -6,7 +6,7 @@ url = "https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.471038843Z"
-seen = false
+seen = true
 +++
 
 Fred Lambert, writing for Electrek:

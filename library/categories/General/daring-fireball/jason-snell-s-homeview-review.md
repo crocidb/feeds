@@ -6,7 +6,7 @@ url = "https://sixcolors.com/post/2026/11/homeview-review-a-late-arrival-with-pr
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.079534379Z"
-seen = false
+seen = true
 +++
 
 Jason Snell:

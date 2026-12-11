@@ -6,7 +6,7 @@ url = "https://talkingpointsmemo.com/live-blog/new-congress-gets-underway-with-h
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.092777892Z"
-seen = false
+seen = true
 +++
 
 Emine Yücel, reporting for TPM:

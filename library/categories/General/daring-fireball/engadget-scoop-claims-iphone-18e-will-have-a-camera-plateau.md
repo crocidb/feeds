@@ -6,7 +6,7 @@ url = "https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-hav
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.290348422Z"
-seen = false
+seen = true
 +++
 
 Filipe Espósito, reporting for Engadget (after [a long stint](https://daringfireball.net/search/Filipe+Espósito) writing for 9to5Mac):

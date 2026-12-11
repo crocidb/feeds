@@ -6,7 +6,7 @@ url = "https://pxlnv.com/linklog/safari-global-privacy-control/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.776353819Z"
-seen = false
+seen = true
 +++
 
 Nick Heer, Pixel Envy:

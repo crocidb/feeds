@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/interactive/2026/11/10/us/supreme-court-guns-misq
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-12T00:42:49.195189543Z"
-seen = false
+seen = true
 +++
 
 Mike McIntire and Eli Murray, reporting for The New York Times (gift link)

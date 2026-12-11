@@ -6,7 +6,7 @@ url = "https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-09T14:47:29.748465885Z"
-seen = false
+seen = true
 +++
 
 Jason Snell at Six Colors:

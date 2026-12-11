@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/11/12/us/politics/lutnick-nvidia-commerce-ch
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.090119930Z"
-seen = false
+seen = true
 +++
 
 Ana Swanson, Tripp Mickle, Maggie Haberman, and Jonathan Swan, in a long deeply-sourced profile of Commerce Secretary Howard Lutnick (gift link):

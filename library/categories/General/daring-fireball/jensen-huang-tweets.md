@@ -6,7 +6,7 @@ url = "https://x.com/JensenHuang/status/2122726005219737649"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.056901543Z"
-seen = false
+seen = true
 +++
 
 Jensen Huang, on X yesterday, hours before Nvidia’s quarterly earnings report:

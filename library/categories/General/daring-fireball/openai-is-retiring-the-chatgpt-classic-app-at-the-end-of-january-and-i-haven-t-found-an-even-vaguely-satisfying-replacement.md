@@ -6,7 +6,7 @@ url = "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-wil
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.899036253Z"
-seen = false
+seen = true
 +++
 
 Marcus Mendes, a month ago, at 9to5Mac:

@@ -6,7 +6,7 @@ url = "https://drewdevault.com/blog/Introducing-sneakernet/"
 author = "Drew DeVault's blog"
 text = ""
 lastupdated = "2026-11-24T14:06:57.583655376Z"
-seen = false
+seen = true
 +++
 
 Over the past couple of weeks I have been working on a project idea I call [sneakernet](https://sneakernet.eu/), named after the [informal term](https://en.wikipedia.org/wiki/Sneakernet) for networks which transmit information on “sneakers” rather than wires or radio, i.e. by physically carrying the data to the destination. The classic, evocative image is of the station wagon full of tapes flying down the highway during an outage, which is (accurately) said to have more bandwidth than most Internet connections.

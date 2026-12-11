@@ -6,7 +6,7 @@ url = "https://www.theatlantic.com/technology/2026/11/jensen-huang-chinese-spy/6
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.777713303Z"
-seen = false
+seen = true
 +++
 
 Charlie Warzel, writing for The Atlantic (gift link):

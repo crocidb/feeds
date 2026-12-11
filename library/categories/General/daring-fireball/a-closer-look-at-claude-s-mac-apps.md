@@ -6,7 +6,7 @@ url = "https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.462818516Z"
-seen = false
+seen = true
 +++
 
 Federico Viticci, writing at MacStories:

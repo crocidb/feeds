@@ -6,7 +6,7 @@ url = "https://x.com/DavidSacks/status/2121070881258504395"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.087518498Z"
-seen = false
+seen = true
 +++
 
 David Sacks, on X:

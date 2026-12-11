@@ -6,7 +6,7 @@ url = "https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.075728370Z"
-seen = false
+seen = true
 +++
 
 [I wrote about David Sacks the other day](https://daringfireball.net/linked/2026/11/13/sacks), in the context of his being one of the Trump 2.0 gang that might get left holding the bag if this Jensen Huang/Nvidia scandal blows up the AI boom/bubble. Sacks *was* the administration’s “AI czar” — [until March](https://www.cnbc.com/2026/03/26/david-sacks-trump-crypto-ai-czar.html), when he announced his time was up. (His position as a “special government employee” was limited to 130 days. Sacks is definitely special.)

@@ -6,7 +6,7 @@ url = "https://daringfireball.net/2026/11/the_50-yard_line"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.055609326Z"
-seen = false
+seen = true
 +++
 
 Ever since the Huang/Nvidia scandal erupted, I’ve been thinking about a short post I wrote back in March, under the headline “[Jensen Huang Doesn’t Smell Anything](https://daringfireball.net/linked/2026/03/31/jensen-huang)”:

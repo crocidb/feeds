@@ -6,7 +6,7 @@ url = "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.902019120Z"
-seen = false
+seen = true
 +++
 
 A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:

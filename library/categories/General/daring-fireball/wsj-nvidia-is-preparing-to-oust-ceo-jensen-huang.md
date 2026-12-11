@@ -6,7 +6,7 @@ url = "https://www.wsj.com/business/nvidia-is-preparing-to-oust-nvidia-ceo-jense
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.104519490Z"
-seen = false
+seen = true
 +++
 
 Robbie Whelan, Josh Dawsey, Amrith Ramkumar, reporting for The Wall Street Journal in the aftermath of the NYT’s scoop that Huang was having an affair with an Nvidia vice president too:

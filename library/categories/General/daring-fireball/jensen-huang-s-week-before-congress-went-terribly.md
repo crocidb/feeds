@@ -6,7 +6,7 @@ url = "https://x.com/Acyn/status/2128521225047790006"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.900683285Z"
-seen = false
+seen = true
 +++
 
 I’m linking here to a 76-second clip of Huang testifying before the Senate Banking Committee yesterday. From [the transcript](https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/):

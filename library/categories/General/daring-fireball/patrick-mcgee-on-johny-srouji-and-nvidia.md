@@ -6,7 +6,7 @@ url = "https://x.com/patrickmcgee_/status/2120799867140550999"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.080844795Z"
-seen = false
+seen = true
 +++
 
 Patrick McGee (author of *[Apple in China](https://bookshop.org/a/56320/9781668053379)*; [my guest on The Talk Show](https://daringfireball.net/thetalkshow/2025/05/29/ep-423) last May), writing on X in response to [Semafor’s reporting](https://www.semafor.com/article/11/11/2026/nvidia-board-preparing-to-oust-ceo-huang-wsj) that Nvidia is “considering” Johny Srouji:

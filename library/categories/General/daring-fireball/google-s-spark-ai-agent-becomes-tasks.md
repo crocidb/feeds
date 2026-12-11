@@ -6,7 +6,7 @@ url = "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free?view_tok
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.852697537Z"
-seen = false
+seen = true
 +++
 
 Emma Roth, The Verge (gift link):

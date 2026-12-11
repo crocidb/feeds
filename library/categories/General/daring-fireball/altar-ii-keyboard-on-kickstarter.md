@@ -6,7 +6,7 @@ url = "https://www.kickstarter.com/projects/electronicamaterials/altar-ii/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.769733937Z"
-seen = false
+seen = true
 +++
 
 [Electronic Materials Office](https://electronicmaterialsoffice.com/) is the brainchild of Andrew Emerson. Back in 2023 he launched the Altar I, a rather distinctive mechanical keyboard. Much thinner than most, very opinionated in its industrial design and keycap typography. I got one and I don’t regret it, but there was too much I didn’t like about it, so it’s mostly sat in a drawer.

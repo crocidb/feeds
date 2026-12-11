@@ -6,7 +6,7 @@ url = "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.897058220Z"
-seen = false
+seen = true
 +++
 
 Apple Newsroom:

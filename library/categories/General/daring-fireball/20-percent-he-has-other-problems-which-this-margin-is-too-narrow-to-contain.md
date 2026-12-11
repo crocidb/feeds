@@ -6,7 +6,7 @@ url = "https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.476454451Z"
-seen = false
+seen = true
 +++
 
 Damian Paletta, writing for The Wall Street Journal (gift link):

@@ -6,7 +6,7 @@ url = "https://www.wsj.com/tech/ai/a-mystery-businessman-introduced-jensen-huang
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.095309046Z"
-seen = false
+seen = true
 +++
 
 Lingling Wei, reporting for The Wall Street Journal:

@@ -6,7 +6,7 @@ url = "https://variety.com/2026/film/global/robert-pattinson-new-james-bond-007-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.074419064Z"
-seen = false
+seen = true
 +++
 
 Variety:

@@ -6,7 +6,7 @@ url = "https://semantical.com/?utm_campaign=df-2026-12"
 author = "Daring Fireball Department of Commerce"
 text = ""
 lastupdated = "2026-11-19T14:05:14.063656904Z"
-seen = false
+seen = true
 +++
 
 Every to-do list runs forever. Ivy runs for a day. Each morning you turn ideas into a plan. Each evening, whatever’s left is an idea again. Nothing is overdue. Tomorrow starts empty.

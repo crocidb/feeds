@@ -6,7 +6,7 @@ url = "https://www.threads.com/@karaswisher/post/DgGBe_XI147"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.314205584Z"
-seen = false
+seen = true
 +++
 
 Kara Swisher, linking to a clip of Jason Calacanis almost getting kicked off a panel on MSNOW:

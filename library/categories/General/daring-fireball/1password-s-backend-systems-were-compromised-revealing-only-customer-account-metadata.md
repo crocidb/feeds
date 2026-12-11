@@ -6,7 +6,7 @@ url = "https://1password.com/blog/update-on-nov-2026-security-incident"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.472357867Z"
-seen = false
+seen = true
 +++
 
 1Password:

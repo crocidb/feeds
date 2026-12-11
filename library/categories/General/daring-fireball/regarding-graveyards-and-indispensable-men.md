@@ -6,7 +6,7 @@ url = "https://www.youtube.com/watch?v=vydmUCGQnyI"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.772325106Z"
-seen = false
+seen = true
 +++
 
 Steve Jobs to 60 Minutes in 2003: “Great things in business are never done by one person. They’re done by a team of people.”

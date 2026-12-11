@@ -6,7 +6,7 @@ url = "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-f
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.904744809Z"
-seen = false
+seen = true
 +++
 
 Press release from the House Committee on Foreign Affairs (which, until January, remains [under Republican control](https://foreignaffairs.house.gov/about/chairman-brian-mast)):

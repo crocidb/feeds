@@ -6,7 +6,7 @@ url = "https://brennan.day/what-fades-and-what-stays-on-guilt-adhd-and-left-poli
 author = "mail@brennanbrown.ca (Brennan Kenneth Brown)"
 text = ""
 lastupdated = "2026-12-01T09:04:08.647412420Z"
-seen = false
+seen = true
 +++
 
 Before dinner is ready, daylight is gone. The sky over 17th Ave. curdles from tangerine into the grey of dishwater at a quarter to five. And the warm chinook arch, camping over the mountains, folds itself back into the dark horizon. Poplars on my street are stripped to the bark, naked. When I walk to the 7-Eleven, the snow squeaks under my shoes. A magpie rattles branches like a fistful of nails in a tin above me.

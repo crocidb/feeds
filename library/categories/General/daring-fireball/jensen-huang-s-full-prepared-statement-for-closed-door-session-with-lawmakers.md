@@ -6,7 +6,7 @@ url = "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.903343705Z"
-seen = false
+seen = true
 +++
 
 Jensen Huang, 900 words in to his 1,200-word statement:

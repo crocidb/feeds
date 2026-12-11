@@ -6,7 +6,7 @@ url = "https://youtu.be/j0Rsv1U3Q7A"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.073141358Z"
-seen = false
+seen = true
 +++
 
 The Oprah Podcast:

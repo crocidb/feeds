@@ -6,7 +6,7 @@ url = "https://brennan.day/the-reports-of-the-death-of-the-author-have-been-grea
 author = "mail@brennanbrown.ca (Brennan Kenneth Brown)"
 text = ""
 lastupdated = "2026-12-06T21:58:19.041054690Z"
-seen = false
+seen = true
 +++
 
 I've done a few IndieWeb carnival entries before—about [love letters](https://brennan.day/a-love-letter-to-everything/), [a fact that turned your entire worldview upside-down](https://brennan.day/farming-is-why-humanity-is-fucked/), [identity and costumes](https://brennan.day/clown-burnout/), and [the place you live](https://brennan.day/knowvember-where-are-you-at/). Typically, these are broad topics that a blogger could tackle from any particular angle.

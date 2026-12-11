@@ -6,7 +6,7 @@ url = "https://daringfireball.net/2026/11/touch_and_glow"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-07T14:31:41.842328232Z"
-seen = false
+seen = true
 +++
 
 I’m not cut out for Los Angeles.

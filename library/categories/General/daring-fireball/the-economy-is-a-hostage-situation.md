@@ -6,7 +6,7 @@ url = "https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.303947006Z"
-seen = false
+seen = true
 +++
 
 Charlie Warzel, writing for The Atlantic (gift link):

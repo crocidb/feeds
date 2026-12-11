@@ -6,7 +6,7 @@ url = "https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-st
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.293813238Z"
-seen = false
+seen = true
 +++
 
 The Guardian:

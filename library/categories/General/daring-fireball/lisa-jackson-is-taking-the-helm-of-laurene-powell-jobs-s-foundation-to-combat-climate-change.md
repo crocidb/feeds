@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jo
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-09T14:47:29.751239492Z"
-seen = false
+seen = true
 +++
 
 David Gelles, reporting for The New York Times (gift link):

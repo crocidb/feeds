@@ -6,7 +6,7 @@ url = "https://ourcal.com/?utm_source=daringfireball&utm_medium=sponsorship&utm_
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.774994765Z"
-seen = false
+seen = true
 +++
 
 My thanks to OurCal for sponsoring last week at DF. You ever have a discussion that starts with “I didn’t see you put that on the calendar”? Could be with your colleagues, could be with your family. But the problem is familiar: Shared calendars solved scheduling, not communication.

@@ -6,7 +6,7 @@ url = "https://x.com/gregjoz/status/2122393925080252469"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.064969200Z"
-seen = false
+seen = true
 +++
 
 Greg Joswiak on X:

@@ -6,7 +6,7 @@ url = "https://garymarcus.substack.com/p/just-say-no-to-anthropics-ipo?r=3k69a0"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.768456312Z"
-seen = false
+seen = true
 +++
 
 Gary Marcus:

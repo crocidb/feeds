@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-in
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.910068387Z"
-seen = false
+seen = true
 +++
 
 Tariq Panja, reporting for The New York Times (gift link):

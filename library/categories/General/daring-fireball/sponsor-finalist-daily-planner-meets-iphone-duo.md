@@ -6,7 +6,7 @@ url = "https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026"
 author = "Daring Fireball Department of Commerce"
 text = ""
 lastupdated = "2026-11-24T14:06:57.888256070Z"
-seen = false
+seen = true
 +++
 
 Finalist has always been a paper planner in software, and now iPhone Duo is the perfect iPhone for it. Customize each Duo pose:

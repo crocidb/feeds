@@ -6,7 +6,7 @@ url = "https://www.nbcuniversal.com/article/peacock-extends-its-vertical-video-l
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.094008389Z"
-seen = false
+seen = true
 +++
 
 Actual headline from an actual press release: “Peacock Extends Its Vertical Video Leadership With a Reimagined Mobile Experience”. Please tell me that someone printed up some t-shirts and hats with “Vertical Video Leadership” on them.

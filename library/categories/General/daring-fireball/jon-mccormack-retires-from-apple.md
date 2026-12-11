@@ -6,7 +6,7 @@ url = "https://daringfireball.net/2026/11/mccormack_retires_from_apple"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.851310313Z"
-seen = false
+seen = true
 +++
 
 Mark Gurman, [reporting for Bloomberg today](https://www.bloomberg.com/news/articles/2026-11-19/apple-s-iphone-camera-and-photos-software-chief-jon-mccormack-leaves-company?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTEwOTM1MSwiZXhwIjoxNzk1NzE0MTUxLCJhcnRpY2xlSWQiOiJUT1IzMlJUOU5KTTUwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.aeSQbn794aHs3B5ecmfYGppiDoPtcY_FXRHn7Hbe76Y) (gift link):

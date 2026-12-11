@@ -6,7 +6,7 @@ url = "https://www.semafor.com/article/11/11/2026/nvidia-board-preparing-to-oust
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.101969677Z"
-seen = false
+seen = true
 +++
 
 Rohan Goswami, Reed Albergotti, and Ashley Gold, reporting for Semafor at 10:27pm ET:

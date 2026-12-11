@@ -6,7 +6,7 @@ url = "https://www.bloomberg.com/news/articles/2026-11-13/inside-jensen-huang-s-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.084835095Z"
-seen = false
+seen = true
 +++
 
 Drake Bennett and Ian King, reporting for Bloomberg (gift link):

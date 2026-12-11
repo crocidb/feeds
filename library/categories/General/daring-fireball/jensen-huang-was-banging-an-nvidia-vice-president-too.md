@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.105812386Z"
-seen = false
+seen = true
 +++
 
 Ryan Mac, Tripp Mickle, and Georgia Gee, reporting for The New York Times:

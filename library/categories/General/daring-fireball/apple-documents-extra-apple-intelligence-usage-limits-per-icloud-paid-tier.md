@@ -6,7 +6,7 @@ url = "https://support.apple.com/en-us/127901"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.848596554Z"
-seen = false
+seen = true
 +++
 
 Apple Support:

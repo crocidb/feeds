@@ -6,7 +6,7 @@ url = "https://sixcolors.com/link/2026/11/ding-dong-the-apple-support-community-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-12T00:42:49.191413959Z"
-seen = false
+seen = true
 +++
 
 Jason Snell:

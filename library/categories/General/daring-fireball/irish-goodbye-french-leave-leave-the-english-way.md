@@ -6,7 +6,7 @@ url = "https://terriblemaps.co.uk/leaving-a-party-without-saying-goodbye/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.066388176Z"
-seen = false
+seen = true
 +++
 
 Over the weekend [I speculated](https://daringfireball.net/linked/2026/11/15/legion-of-pcast) that Apple, Microsoft, and Amazon have “made their Irish goodbyes” from the Trump 2.0 administration (including having no representatives on the David Sacks-led [PCAST](https://www.whitehouse.gov/ostp/presidents-council-of-advisors-on-science-and-technology/)). I [learned today](https://pdx.social/@nedley/117623491685583828) that what we Americans call an “Irish goodbye” is called a “French leave” in the U.K., and “leaving the English way” in France. The rest of Europe is split between those two, but only Americans and Canadians call it an “Irish goodbye”. (And, somehow, the Germans call it “doing a Polish one”, which is not what I would guess that phrase means.)

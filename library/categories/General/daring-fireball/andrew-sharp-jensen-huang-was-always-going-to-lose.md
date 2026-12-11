@@ -6,7 +6,7 @@ url = "https://sharptext.net/2026/jensen-huang-was-always-going-to-lose/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.083558278Z"
-seen = false
+seen = true
 +++
 
 Andrew Sharp, in an excellent column at Sharp Text:

@@ -6,7 +6,7 @@ url = "https://www.businessinsider.com/jensen-huang-returns-to-nvidia-hq-im-terr
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-24T14:06:57.889671344Z"
-seen = false
+seen = true
 +++
 
 Geoff Weiss, reporting for Business Insider:

@@ -6,7 +6,7 @@ url = "https://www.semafor.com/article/11/23/2026/jensen-huang-reinstated-as-nvi
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-24T14:06:57.892225244Z"
-seen = false
+seen = true
 +++
 
 Rohan Goswami and Shelby Talcott, reporting for Semafor this morning:

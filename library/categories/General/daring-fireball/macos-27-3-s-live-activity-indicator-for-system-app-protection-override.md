@@ -6,7 +6,7 @@ url = "https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_ov
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-09T14:47:29.749965698Z"
-seen = false
+seen = true
 +++
 
 Two weeks ago I wrote, mostly approvingly, [about the new “System & App Protection Override” privacy features](https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_in_macos_273) that had then debuted in beta 2 of MacOS 27.3 (Golden Gate). I still don’t have a problem with the new, more prominent, and slightly more onerous dialogs for granting apps exceptional privileges like Full Disk Access. Yes, the alert for granting this is [quite unusual-looking](https://www.macrumors.com/2026/11/16/macos-27-3-full-desk-access/), and it’s jarring to see thumbnails of images from your own Photos library. But these privileges are exceptional, so they deserve an exceptional interface. A big problem with the old UI for granting these permissions is that the permission-granting alerts looked so banal. This new UI is supposed to jar you into attention, not necessarily scare you off. I think it succeeds.

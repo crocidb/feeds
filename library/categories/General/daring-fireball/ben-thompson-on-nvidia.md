@@ -6,7 +6,7 @@ url = "https://stratechery.com/2026/obituaries/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.070387505Z"
-seen = false
+seen = true
 +++
 
 Ben Thompson at Stratechery:

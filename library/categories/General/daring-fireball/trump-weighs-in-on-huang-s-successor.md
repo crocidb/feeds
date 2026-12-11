@@ -6,7 +6,7 @@ url = "https://truthsocial.com/@realDonaldTrump/posts/117604177898784579"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.097781299Z"
-seen = false
+seen = true
 +++
 
 The president of the United States, on his blog:

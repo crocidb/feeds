@@ -6,7 +6,7 @@ url = "https://techcrunch.com/2026/11/12/jensen-huang-agrees-to-testify-before-c
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.091418496Z"
-seen = false
+seen = true
 +++
 
 Aisha Malik, TechCrunch:

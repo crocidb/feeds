@@ -6,7 +6,7 @@ url = "https://www.wsj.com/health/measles-is-back-it-will-take-years-to-eliminat
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.847234779Z"
-seen = false
+seen = true
 +++
 
 Sumathi Reddy, writing for The Wall Street Journal (gift link):

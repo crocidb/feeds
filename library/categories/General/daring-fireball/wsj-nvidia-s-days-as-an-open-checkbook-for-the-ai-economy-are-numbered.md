@@ -6,7 +6,7 @@ url = "https://www.wsj.com/tech/ai/nvidias-days-as-an-open-checkbook-for-the-ai-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.071695811Z"
-seen = false
+seen = true
 +++
 
 Robbie Whelan, Anissa Gardizy, Kate Clark, reporting for The Wall Street Journal:

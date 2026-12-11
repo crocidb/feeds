@@ -6,7 +6,7 @@ url = "https://support.apple.com/en-us/149699"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.060971141Z"
-seen = false
+seen = true
 +++
 
 I’m seeing some people object to these settings as being scarier “scare sheets”, and while I disagree, I think that’s a reasonable debate. But I think it’s indisputable that Apple put a lot of thought into these new settings and permissions. Again, you might disagree with their intentions and assumptions here, but given their stated intentions and assumptions — to wit: that many Mac users were granting Full Disk Access permissions to too many apps without realizing just how much access that entails — I think this is a very considered design. The previous settings for these permissions seem slapdash in comparison — like a lot of the “new” Mac System Settings panels.

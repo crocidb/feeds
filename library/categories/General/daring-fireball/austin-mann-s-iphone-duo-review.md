@@ -6,7 +6,7 @@ url = "https://www.austinmann.com/trek/iphone-duo"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-12T00:42:49.192686654Z"
-seen = false
+seen = true
 +++
 
 Austin Mann:

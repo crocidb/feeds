@@ -6,7 +6,7 @@ url = "https://www.usatoday.com/story/opinion/columnist/2026/11/19/musk-maga-tru
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-24T14:06:57.894754964Z"
-seen = false
+seen = true
 +++
 
 Rex Huppke, writing at USA Today:

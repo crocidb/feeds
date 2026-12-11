@@ -6,7 +6,7 @@ url = "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.466821270Z"
-seen = false
+seen = true
 +++
 
 Tim Bradshaw and Michael Acton, reporting for the Financial Times:

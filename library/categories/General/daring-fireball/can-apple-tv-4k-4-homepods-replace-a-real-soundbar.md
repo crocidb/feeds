@@ -6,7 +6,7 @@ url = "https://www.youtube.com/watch?v=2TFjTjwoOdc"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.911549490Z"
-seen = false
+seen = true
 +++
 
 20-minute YouTube review and competitive comparison from Caleb Denison:

@@ -6,7 +6,7 @@ url = "https://9to5mac.com/2026/11/16/macos-27-3-includes-new-privacy-controls-f
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.067797593Z"
-seen = false
+seen = true
 +++
 
 [Remember a month ago](https://daringfireball.net/2026/10/apple_full_disk_access) when Apple announced, [without any significant detail](https://developer.apple.com/news/?id=p6zjojqw), that they would be changing the permission-granting UI for Full Disk Access to “introduce additional controls to ensure that users who genuinely wish to grant an app this extraordinary level of access can only do so with very explicit user action”? It’s launching today in developer beta 2 of MacOS 27.3. Chance Miller has a great overview at 9to5Mac:

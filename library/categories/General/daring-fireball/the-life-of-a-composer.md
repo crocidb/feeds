@@ -6,7 +6,7 @@ url = "https://composer.pablostanley.com/#1"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.475083397Z"
-seen = false
+seen = true
 +++
 
 [Via Marcin Wichary](https://unsung.aresluna.org/ive-spent-years-on-it-years-on-a-box/), who writes:

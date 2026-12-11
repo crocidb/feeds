@@ -6,7 +6,7 @@ url = "https://brennan.day/review-can-truth-be-performed-on-you-can-see-everythi
 author = "mail@brennanbrown.ca (Brennan Kenneth Brown)"
 text = ""
 lastupdated = "2026-12-06T21:58:19.042802383Z"
-seen = false
+seen = true
 +++
 
 Note: Spoilers ahead. This review covers the second half of the film. Fielder and Oppenheim have specifically [asked critics not to spoil the second half](https://www.theringer.com/2026/10/16/you-can-see-everything/you-can-see-everything-review-nathan-fielder-elizabeth-holmes-documentary).

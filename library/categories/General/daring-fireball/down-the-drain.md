@@ -6,7 +6,7 @@ url = "https://leancrew.com/all-this/2026/12/down-the-drain/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-09T14:47:29.753812602Z"
-seen = false
+seen = true
 +++
 
 Dr. Drang:

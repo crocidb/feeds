@@ -6,7 +6,7 @@ url = "https://www.ycombinator.com/library/Tq-jensen-huang-the-mindset-that-buil
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.099114995Z"
-seen = false
+seen = true
 +++
 
 Jenson Huang, in an on-stage interview with Garry Tan at Y Combinator’s “Startup School”, three months ago, on how Nvidia is organized (starting at 17m:00s):

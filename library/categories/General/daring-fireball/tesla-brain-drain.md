@@ -6,7 +6,7 @@ url = "https://electrek.co/2026/11/09/tesla-deep-bench-gone-musk-admits-talent-s
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.784176157Z"
-seen = false
+seen = true
 +++
 
 Fred Lambert, writing for Electrek:

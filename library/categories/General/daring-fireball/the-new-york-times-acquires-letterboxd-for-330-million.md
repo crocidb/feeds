@@ -6,7 +6,7 @@ url = "https://www.nytco.com/press/letterboxd/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-09T14:47:29.755182117Z"
-seen = false
+seen = true
 +++
 
 Press release from The New York Times Company:

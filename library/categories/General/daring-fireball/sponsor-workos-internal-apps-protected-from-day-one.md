@@ -6,7 +6,7 @@ url = "http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newslett
 author = "Daring Fireball Department of Commerce"
 text = ""
 lastupdated = "2026-12-01T09:04:08.461405912Z"
-seen = false
+seen = true
 +++
 
 Anyone can vibe-code an internal app now. But how is it protected? That’s what WorkOS solved with Atlas: company sign-in and access controls baked into every app from the first deploy, so you never rebuild auth app by app.

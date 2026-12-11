@@ -6,7 +6,7 @@ url = "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.908776512Z"
-seen = false
+seen = true
 +++
 
 CNBC:

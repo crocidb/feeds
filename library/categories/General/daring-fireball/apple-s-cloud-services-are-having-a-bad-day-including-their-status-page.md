@@ -6,7 +6,7 @@ url = "https://www.macrumors.com/2026/11/17/apple-accounts-experiencing-issues/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.059657415Z"
-seen = false
+seen = true
 +++
 
 Juli Clover, MacRumors:

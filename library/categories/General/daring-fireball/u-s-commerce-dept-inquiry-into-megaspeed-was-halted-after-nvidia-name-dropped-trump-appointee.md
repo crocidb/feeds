@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/11/09/business/economy/nvidia-megaspeed-inve
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.779000098Z"
-seen = false
+seen = true
 +++
 
 Ana Swanson and Devlin Barrett, reporting yesterday for The New York Times (gift link):

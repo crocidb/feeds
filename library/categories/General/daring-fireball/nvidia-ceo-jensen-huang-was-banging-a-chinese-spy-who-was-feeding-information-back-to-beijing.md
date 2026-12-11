@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/11/08/technology/nvidia-investigation-jensen
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.788296850Z"
-seen = false
+seen = true
 +++
 
 Tripp Mickle, reporting for The New York Times:

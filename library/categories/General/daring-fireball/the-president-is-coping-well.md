@@ -6,7 +6,7 @@ url = "https://www.wsj.com/politics/policy/trump-signs-proclamation-he-says-will
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-06T15:07:03.057871361Z"
-seen = false
+seen = true
 +++
 
 The WSJ, “Trump Signs Proclamation He Says Will Protect Oval Office From Major Changes”:

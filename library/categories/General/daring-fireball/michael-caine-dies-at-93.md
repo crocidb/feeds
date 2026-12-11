@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocke
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.907465628Z"
-seen = false
+seen = true
 +++
 
 Robert Berkvist, writing for The New York Times (gift link):

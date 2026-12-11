@@ -6,7 +6,7 @@ url = "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-r
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.088786494Z"
-seen = false
+seen = true
 +++
 
 Paresh Dave and Zoë Schiffer, reporting for Wired:

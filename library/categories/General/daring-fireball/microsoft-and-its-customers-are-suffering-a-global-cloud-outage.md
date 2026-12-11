@@ -6,7 +6,7 @@ url = "https://arstechnica.com/tech-policy/2026/11/microsoft-blames-failed-serve
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.086177971Z"
-seen = false
+seen = true
 +++
 
 Ashley Belanger, Ars Technica:

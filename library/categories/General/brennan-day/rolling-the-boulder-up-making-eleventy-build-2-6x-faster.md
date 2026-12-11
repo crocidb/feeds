@@ -6,7 +6,7 @@ url = "https://brennan.day/rolling-the-boulder-up-making-eleventy-build-2-6-fast
 author = "mail@brennanbrown.ca (Brennan Kenneth Brown)"
 text = ""
 lastupdated = "2026-12-06T21:58:19.039251347Z"
-seen = false
+seen = true
 +++
 
 It's been a while since my last technical post, and once again we're here trying to optimize and decrease build times of my ever-increasingly bloated little blog.

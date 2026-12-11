@@ -6,7 +6,7 @@ url = "https://tidbits.com/2026/11/13/setshot-1-0-tracks-even-more-macos-setting
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.058219409Z"
-seen = false
+seen = true
 +++
 
 Adam Engst, writing at TidBITS:

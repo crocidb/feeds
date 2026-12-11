@@ -6,7 +6,7 @@ url = "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=e
 author = "Daring Fireball Department of Commerce"
 text = ""
 lastupdated = "2026-12-09T14:47:29.752542397Z"
-seen = false
+seen = true
 +++
 
 Copilot Money brings your spending, budgets, investments, and net worth together on iPhone, iPad, Mac, and Web. Now it has a Money Assistant, live first on iPhone.

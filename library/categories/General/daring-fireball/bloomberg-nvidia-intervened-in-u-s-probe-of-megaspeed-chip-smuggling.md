@@ -6,7 +6,7 @@ url = "https://www.bloomberg.com/news/articles/2026-11-09/nvidia-intervened-in-u
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.770996421Z"
-seen = false
+seen = true
 +++
 
 Mackenzie Hawkins, reporting yesterday for Bloomberg:

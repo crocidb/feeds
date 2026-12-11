@@ -6,7 +6,7 @@ url = "https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.297082824Z"
-seen = false
+seen = true
 +++
 
 The Wall Street Journal Editorial Board:

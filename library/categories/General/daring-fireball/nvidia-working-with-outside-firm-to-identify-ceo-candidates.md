@@ -6,7 +6,7 @@ url = "https://www.bloomberg.com/news/articles/2026-11-11/nvidia-working-with-ou
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.103267753Z"
-seen = false
+seen = true
 +++
 
 Nina Trentmann and Ian King, reporting tonight for Bloomberg:

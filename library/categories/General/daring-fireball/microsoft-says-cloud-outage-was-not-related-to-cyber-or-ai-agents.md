@@ -6,7 +6,7 @@ url = "https://x.com/microsoft/status/2121282013600907325"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.082201342Z"
-seen = false
+seen = true
 +++
 
 Microsoft, yesterday, in a statement on X:

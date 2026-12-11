@@ -6,7 +6,7 @@ url = "https://www.newyorker.com/magazine/2026/11/30/scott-bessent-profile"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.316612314Z"
-seen = false
+seen = true
 +++
 
 Bessent comes across as a far more interesting man than I gave him credit for:

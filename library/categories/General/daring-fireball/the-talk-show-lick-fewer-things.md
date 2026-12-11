@@ -6,7 +6,7 @@ url = "https://daringfireball.net/thetalkshow/2026/11/30/ep-458"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.460073688Z"
-seen = false
+seen = true
 +++
 
 David Pierce joins the show to discuss whether X marks the spot, or is just a stain on the social media carpet. Also: the ongoing soap opera at Nvidia.

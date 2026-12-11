@@ -6,7 +6,7 @@ url = "https://ladybird.org/posts/alpha/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.465522496Z"
-seen = false
+seen = true
 +++
 
 Andreas Kling:

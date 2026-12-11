@@ -6,7 +6,7 @@ url = "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-a
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-24T14:06:57.895995709Z"
-seen = false
+seen = true
 +++
 
 Nvidia Newsroom:

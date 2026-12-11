@@ -6,7 +6,7 @@ url = "https://www.bloomberg.com/news/features/2025-12-22/nvidia-partner-megaspe
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.781602478Z"
-seen = false
+seen = true
 +++
 
 Mackenzie Hawkins, Andy Lin, and Kari Soo Lindberg, reporting for Bloomberg last year on December 22 ([Archive.today link](https://archive.ph/f3Id1)):

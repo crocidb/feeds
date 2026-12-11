@@ -6,7 +6,7 @@ url = "https://www.theverge.com/games/1035801/grand-theft-auto-6-review?view_tok
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.854221801Z"
-seen = false
+seen = true
 +++
 
 Andrew Webster, The Verge (gift link):

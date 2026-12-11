@@ -6,7 +6,7 @@ url = "https://semantical.com/?utm_campaign=df-2026-12"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.844446402Z"
-seen = false
+seen = true
 +++
 
 My thanks to Semantical for sponsoring DF last week to promote Ivy, the to-do list that ends. Typical to-do lists run forever. Ivy runs for one day. The concept is delightfully simple, but very effective. Each morning you make of list of things to do today, adding new items or pulling from a list of “ideas”. At the end of the day, whatever was left undone from your list goes back into the pool of ideas. Tomorrow starts empty.

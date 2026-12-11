@@ -6,7 +6,7 @@ url = "https://www.youtube.com/watch?v=f2GZtWuUPl0"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-08T15:42:35.669533482Z"
-seen = false
+seen = true
 +++
 
 Tyler Stalman and David Altizer were kind enough to have me on their show this week. These new MacBook Pros are very fun computers that are very fun to talk about.

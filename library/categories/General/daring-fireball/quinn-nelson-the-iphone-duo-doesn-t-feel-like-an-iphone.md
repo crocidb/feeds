@@ -6,7 +6,7 @@ url = "https://www.youtube.com/watch?v=cxjdVVVryC4"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-12T00:42:49.193929749Z"
-seen = false
+seen = true
 +++
 
 This is a really good and fair Duo review.

@@ -6,7 +6,7 @@ url = "https://nypost.com/2026/11/23/us-news/trump-suggests-jensen-huang-could-h
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.300437771Z"
-seen = false
+seen = true
 +++
 
 Steven Nelson, writing for The New York Post:

@@ -6,7 +6,7 @@ url = "https://daringfireball.net/2026/11/a_week_with_the_new_privacy_controls_i
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.845926295Z"
-seen = false
+seen = true
 +++
 
 On Monday, when the second betas of the v27.3 OSes came out, [I posted about Apple adding the new privacy controls](https://daringfireball.net/linked/2026/11/16/macos-27-full-disk-access) they had [promised a month prior](https://daringfireball.net/2026/10/apple_full_disk_access), in the wake of Meta’s Muse app [surprising some users](https://daringfireball.net/linked/2026/09/22/aten-muse) with what information it had access to (e.g., incoming iMessages) after being granted Full Disk Access — which authorization some users just clicked right through. I also posted a link to Apple’s [corresponding new support documents](https://daringfireball.net/linked/2026/11/16/apple-support-full-disk-access). My initial take on Monday:

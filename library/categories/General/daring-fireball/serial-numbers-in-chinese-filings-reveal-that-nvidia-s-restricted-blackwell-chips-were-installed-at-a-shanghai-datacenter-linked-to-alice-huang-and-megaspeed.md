@@ -6,7 +6,7 @@ url = "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.468171824Z"
-seen = false
+seen = true
 +++
 
 Andy Lin, Mackenzie Hawkins, and Kari Soo Lindberg, reporting for Bloomberg:<sup>*</sup>

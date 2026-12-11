@@ -6,7 +6,7 @@ url = "https://daringfireball.net/2026/12/britches_resizing"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-09T14:47:29.747166819Z"
-seen = false
+seen = true
 +++
 
 Mark Gurman, in his Power On column at Bloomberg this weekend, [calls on Apple to completely replace iOS with some sort of AI OS](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM) (gift link):

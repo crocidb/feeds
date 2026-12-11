@@ -6,7 +6,7 @@ url = "https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_come
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.469688169Z"
-seen = false
+seen = true
 +++
 
 [Speaking of](https://daringfireball.net/linked/2026/11/25/the-life-of-a-composer) Marcin Wichary, like me, he’s a big user of Apple Notes. Unlike me, he’s such a big user of Notes that he (somehow) [uses Notes as the CMS](https://unsung.aresluna.org/technical-details/) for the whole Unsung blog. [In a post this week](https://unsung.aresluna.org/if-a-feature-falls-in-a-forest-pt-2/), he wrote about how Notes — like file systems and most other notes apps — keeps two dates for each note: created and modified. You can sort your list of notes in Notes by either date; the default is by modification date, which Notes calls “edited”. Conveniently, Notes will remember your sorting preference on a per-folder basis. So if you have a folder of notes that you use as a journal, you can sort that folder by date created, without affecting the sort order for your other folders. (Notes only remembers each folder’s sort-by order per device, so if you use multiple devices, you’ll need to change the sort-by setting for a given folder on each device.)

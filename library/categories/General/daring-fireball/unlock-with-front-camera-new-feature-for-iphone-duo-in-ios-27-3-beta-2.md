@@ -6,7 +6,7 @@ url = "https://www.macrumors.com/2026/11/16/iphone-duo-face-unlock/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.069081589Z"
-seen = false
+seen = true
 +++
 
 Juli Clover, MacRumors:

@@ -6,7 +6,7 @@ url = "https://culperresearch.com/wp-content/uploads/2026/05/Culper_NVDA_5-13-20
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.782929922Z"
-seen = false
+seen = true
 +++
 
 Culper Research is a short-seller that published a report ([PDF](https://culperresearch.com/wp-content/uploads/2026/05/Culper_NVDA_5-13-2026.pdf) and in [a thread on X](https://x.com/CulperResearch/status/2054623784452120917)) in May alleging that Nvidia “had a China problem”. From the start of its report:

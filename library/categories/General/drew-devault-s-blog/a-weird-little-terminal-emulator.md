@@ -6,7 +6,7 @@ url = "https://drewdevault.com/blog/A-weird-little-terminal/"
 author = "Drew DeVault's blog"
 text = ""
 lastupdated = "2026-12-06T21:58:18.840836316Z"
-seen = false
+seen = true
 +++
 
 Rex is a new (non-free) terminal emulator from Superlogical, the brainchild of Mitchell Hashimoto, author of Ghostty. Rex is designed mainly for users who are all in on vibe coding. [The all-star team behind the project](https://www.superlogical.com/vision) is a tightly woven web of weirdos with lots of money and shitty politics in and around FOSS.

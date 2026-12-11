@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/11/08/us/politics/rubio-nvidia-ceo-chinese-s
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.785568351Z"
-seen = false
+seen = true
 +++
 
 Maggie Haberman, Jonathan Swan, Julian E. Barnes, and Tripp Mickle, reporting for The New York Times (gift link):

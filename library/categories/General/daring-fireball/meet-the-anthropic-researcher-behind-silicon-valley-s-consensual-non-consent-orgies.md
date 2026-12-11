@@ -6,7 +6,7 @@ url = "https://freebeacon.com/america/horrifying-meet-the-anthropic-researcher-b
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.062330978Z"
-seen = false
+seen = true
 +++
 
 Aaron Sibarium, writing for The Free Beacon:

@@ -6,7 +6,7 @@ url = "https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-06T21:58:18.906169242Z"
-seen = false
+seen = true
 +++
 
 Deadline:

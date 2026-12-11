@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-mus
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-09T14:47:29.756523861Z"
-seen = false
+seen = true
 +++
 
 The New York Times (gift link):

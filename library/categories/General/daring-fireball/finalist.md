@@ -6,7 +6,7 @@ url = "https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.464144042Z"
-seen = false
+seen = true
 +++
 
 My thanks to Finalist for sponsoring last week at Daring Fireball. Finalist is a remarkable, ambitious, and novel app for iPhone, iPad, and the Mac from indie developer Slaven Radic. It’s always been an app inspired by paper planners, and now, with the iPhone Duo, there’s a perfect iPhone for that metaphor. With Finalist, you can customize each Duo pose:

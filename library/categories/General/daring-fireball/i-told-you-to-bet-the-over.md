@@ -6,7 +6,7 @@ url = "https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?st=
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-25T14:41:59.306614795Z"
-seen = false
+seen = true
 +++
 
 The Wall Street Journal, “The Frantic White House Push to Get Jensen Huang Back” (gift link):

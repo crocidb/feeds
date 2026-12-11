@@ -6,7 +6,7 @@ url = "https://daringfireball.net/thetalkshow/2026/11/20/ep-457"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-23T10:53:38.849905469Z"
-seen = false
+seen = true
 +++
 
 Christina Warren returns for a jam-packed show: Jensen Huang-gate at Nvidia, the HomeView, the new iPad Mini, more on the iPhone Duo, and Robert “R-Patz” Pattinson taking the role of James Bond.

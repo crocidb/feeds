@@ -6,7 +6,7 @@ url = "https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationsh
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.096541342Z"
-seen = false
+seen = true
 +++
 
 Reuters:

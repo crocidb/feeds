@@ -6,7 +6,7 @@ url = "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-19T14:05:14.100556640Z"
-seen = false
+seen = true
 +++
 
 Nvidia Newsroom:

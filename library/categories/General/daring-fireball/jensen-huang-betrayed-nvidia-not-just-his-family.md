@@ -6,7 +6,7 @@ url = "https://www.nytimes.com/2026/11/06/us/politics/chinese-spy-agency-nvidia-
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.786904875Z"
-seen = false
+seen = true
 +++
 
 Julian E. Barnes, Tripp Mickle, Paul Mozur, and Maggie Haberman, reporting for The New York Times on Friday:

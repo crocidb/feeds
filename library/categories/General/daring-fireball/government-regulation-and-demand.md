@@ -6,7 +6,7 @@ url = "https://stratechery.com/2026/obituaries/"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-24T14:06:57.893488879Z"
-seen = false
+seen = true
 +++
 
 Last week [I linked to a column](https://daringfireball.net/linked/2026/11/16/ben-thompson-on-nvidia) from Ben Thompson on Nvidia and Jensen Huang. A week later that whole situation has changed. But there was another bit in the same column I’ve been thinking about. Thompson wrote about the argument that it’s good for the U.S. to keep China hooked on chips from a U.S. company like Nvidia:

@@ -6,7 +6,7 @@ url = "https://www.wired.com/story/i-spent-30-minutes-with-apples-ceo-now-i-know
 author = "John Gruber"
 text = ""
 lastupdated = "2026-11-11T16:05:17.773684430Z"
-seen = false
+seen = true
 +++
 
 Steven Levy at Wired, in a terrific post-event follow-up to his exclusive early look at the new MacBook Pros ([News+ link](https://apple.news/AzfuovlZARN2bha2V8pcsNA)):

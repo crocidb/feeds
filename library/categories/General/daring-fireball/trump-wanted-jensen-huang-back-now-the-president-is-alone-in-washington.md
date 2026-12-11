@@ -6,7 +6,7 @@ url = "https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html"
 author = "John Gruber"
 text = ""
 lastupdated = "2026-12-01T09:04:08.473710062Z"
-seen = false
+seen = true
 +++
 
 CNBC:
