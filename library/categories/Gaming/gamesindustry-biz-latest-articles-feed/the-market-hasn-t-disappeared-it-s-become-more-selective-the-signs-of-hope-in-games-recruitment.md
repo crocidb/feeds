@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/the-market-hasnt-disappeared-its-become-mor
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-09T14:47:29.255589800Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/sandisk-udRj4qXyAPs-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp)

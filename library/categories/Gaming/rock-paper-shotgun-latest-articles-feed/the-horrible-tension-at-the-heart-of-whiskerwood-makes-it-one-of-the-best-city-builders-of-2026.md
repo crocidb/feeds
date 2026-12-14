@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-horrible-tension-at-the-heart-of-whi
 author = "Julian Benson"
 text = ""
 lastupdated = "2026-12-09T14:47:29.406588254Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Whiskerwood-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/11-unofficial-gta-6-pc-porting-efforts-t
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.285722120Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-writer-on-politics-american-dream-satire-01.jpg?width=690&quality=85&format=jpg&auto=webp)

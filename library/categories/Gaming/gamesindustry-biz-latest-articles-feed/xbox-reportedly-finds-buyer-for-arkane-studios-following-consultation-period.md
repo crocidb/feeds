@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-stud
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.411393326Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/arkane-logo.jpg?width=690&quality=85&format=jpg&auto=webp)

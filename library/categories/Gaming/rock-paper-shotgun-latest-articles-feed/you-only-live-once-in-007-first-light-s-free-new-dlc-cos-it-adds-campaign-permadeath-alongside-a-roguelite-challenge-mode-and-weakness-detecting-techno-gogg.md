@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-f
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-10T14:40:55.696356875Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/007-first-light-you-only-live-once-free-dlc-01.jpg?width=690&quality=85&format=jpg&auto=webp)

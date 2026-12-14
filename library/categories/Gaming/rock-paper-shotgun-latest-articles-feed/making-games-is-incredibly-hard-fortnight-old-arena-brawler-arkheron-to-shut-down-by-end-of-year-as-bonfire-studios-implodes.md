@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnigh
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-09T14:47:29.426036673Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Arkheron.png?width=690&quality=85&format=jpg&auto=webp)

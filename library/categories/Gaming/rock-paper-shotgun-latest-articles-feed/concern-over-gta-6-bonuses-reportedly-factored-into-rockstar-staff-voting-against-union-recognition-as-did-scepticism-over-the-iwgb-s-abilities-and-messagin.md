@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-fa
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.281935146Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-15.jpg?width=690&quality=85&format=jpg&auto=webp)

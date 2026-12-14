@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-10T14:40:55.703518205Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-discord-respond-potential-subpoena-01.jpg?width=690&quality=85&format=jpg&auto=webp)

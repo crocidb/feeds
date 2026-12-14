@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.263204229Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/square-enix-collective1.png?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fes
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T14:13:56.096631026Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/steam-cancels-the-february-2027-next-fest-cover6b0df1f410960.jpg?width=690&quality=85&format=jpg&auto=webp)

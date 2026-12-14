@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/roblox-signs-licensing-deal-with-prs-for-mu
 author = "Vikki Blake"
 text = ""
 lastupdated = "2026-12-01T09:04:08.312975781Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/UbWClbf7.png?width=690&quality=85&format=jpg&auto=webp)

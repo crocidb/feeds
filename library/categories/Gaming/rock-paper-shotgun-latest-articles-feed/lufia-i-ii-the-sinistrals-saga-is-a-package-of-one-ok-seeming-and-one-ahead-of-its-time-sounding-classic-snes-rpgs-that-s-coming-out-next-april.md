@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-pack
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.293247069Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/lufia.jpg?width=690&quality=85&format=jpg&auto=webp)

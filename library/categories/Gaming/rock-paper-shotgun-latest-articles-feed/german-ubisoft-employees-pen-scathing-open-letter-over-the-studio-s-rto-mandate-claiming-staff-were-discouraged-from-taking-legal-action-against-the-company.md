@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/german-ubisoft-employees-pen-scathing-op
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.273053003Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/rayman-legends-retold_0000_heroes-on-a-walk.jpg?width=690&quality=85&format=jpg&auto=webp)

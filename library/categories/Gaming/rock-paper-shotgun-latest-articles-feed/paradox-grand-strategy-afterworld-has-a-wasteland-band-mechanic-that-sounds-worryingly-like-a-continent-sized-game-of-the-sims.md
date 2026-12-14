@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/paradox-grand-strategy-afterworld-has-a-
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.163219294Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/afterworld.png?width=690&quality=85&format=jpg&auto=webp)

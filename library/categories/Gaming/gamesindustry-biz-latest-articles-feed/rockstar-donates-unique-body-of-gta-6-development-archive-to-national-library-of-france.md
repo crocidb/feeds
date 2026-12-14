@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-devel
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-07T10:57:55.133551705Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=690&quality=85&format=jpg&auto=webp)

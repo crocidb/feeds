@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-09T14:47:29.418256505Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/F35.png?width=690&quality=85&format=jpg&auto=webp)

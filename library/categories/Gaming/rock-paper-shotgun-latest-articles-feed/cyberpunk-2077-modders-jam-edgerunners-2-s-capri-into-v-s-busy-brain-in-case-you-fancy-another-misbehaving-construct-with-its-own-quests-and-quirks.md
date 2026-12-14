@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/cyberpunk-2077-modders-jam-edgerunners-2
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.290749100Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/cyberpunk-2077-edgerunners-2-capri-mod-01.jpg?width=690&quality=85&format=jpg&auto=webp)

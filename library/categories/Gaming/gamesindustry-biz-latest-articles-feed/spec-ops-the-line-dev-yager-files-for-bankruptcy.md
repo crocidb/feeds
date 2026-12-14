@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankr
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-01T09:04:08.291645038Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/yager-new-logo.webp?width=690&quality=85&format=jpg&auto=webp)

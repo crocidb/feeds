@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/ubisoft-now-require-their-devs-to-explai
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.157591297Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/farcry-tv-series-fx-rob-mac-01.jpg?width=690&quality=85&format=jpg&auto=webp)

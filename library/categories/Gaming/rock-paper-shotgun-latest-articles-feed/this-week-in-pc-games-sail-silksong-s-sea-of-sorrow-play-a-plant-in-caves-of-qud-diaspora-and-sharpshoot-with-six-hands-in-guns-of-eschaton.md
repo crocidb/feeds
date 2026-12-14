@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-09T14:47:29.431391810Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Screenshot-2026-12-07-125834.png?width=690&quality=85&format=jpg&auto=webp)

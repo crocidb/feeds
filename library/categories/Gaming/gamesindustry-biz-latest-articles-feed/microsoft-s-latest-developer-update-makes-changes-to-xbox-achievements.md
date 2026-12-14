@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-ch
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-06T21:58:18.402519963Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/acheivement.jpeg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://akselmo.dev/posts/lookback2026/"
 author = "Akseli"
 text = ""
 lastupdated = "2026-12-10T14:40:55.979436402Z"
-seen = false
+seen = true
 +++
 
 *Ramble about past and future, in KDE and outside.*

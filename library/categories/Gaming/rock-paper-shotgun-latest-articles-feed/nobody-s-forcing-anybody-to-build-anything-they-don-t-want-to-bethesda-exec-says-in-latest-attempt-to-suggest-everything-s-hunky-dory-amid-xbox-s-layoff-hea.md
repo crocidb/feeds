@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anythin
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.121564965Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/iron-galaxy-deny-fallout-remasters-01.jpg?width=690&quality=85&format=jpg&auto=webp)

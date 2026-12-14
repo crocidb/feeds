@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-th
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-07T10:57:54.940095178Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/skarven.jpg?width=690&quality=85&format=jpg&auto=webp)

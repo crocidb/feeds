@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/gaming-sector-to-benefit-from-funding-packa
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.316943864Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/nathaniel-cherian-2Z9isw4Pamk-unsplash.png?width=690&quality=85&format=jpg&auto=webp)

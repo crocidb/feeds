@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-usi
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.249931390Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.jpg?width=690&quality=85&format=jpg&auto=webp)

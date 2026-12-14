@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dr
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-01T14:13:56.560428462Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Eclipse.png?width=690&quality=85&format=jpg&auto=webp)

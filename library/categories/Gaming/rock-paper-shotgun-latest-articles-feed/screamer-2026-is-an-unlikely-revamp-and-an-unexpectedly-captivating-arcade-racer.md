@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/screamer-2026-is-an-unlikely-revamp-and-
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-06T21:58:18.289499675Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Screamer-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

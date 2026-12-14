@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/rps-advent-calendar-2026"
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-01T14:13:56.557897692Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp)

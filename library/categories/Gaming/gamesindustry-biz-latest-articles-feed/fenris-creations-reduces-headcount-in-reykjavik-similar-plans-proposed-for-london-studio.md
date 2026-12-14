@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykj
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T14:13:56.092733682Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/fenris-creations.webp?width=690&quality=85&format=jpg&auto=webp)

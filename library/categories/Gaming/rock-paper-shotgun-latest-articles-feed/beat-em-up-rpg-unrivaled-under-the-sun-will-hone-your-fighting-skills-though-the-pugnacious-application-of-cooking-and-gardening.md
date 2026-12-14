@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-w
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-10T14:40:55.697922059Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Unrivaled-Under-The-Sun-reveal.png?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/ubisoft-staff-must-justify-not-using-genera
 author = "Vikki Blake"
 text = ""
 lastupdated = "2026-12-01T09:04:08.311680606Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/new_ubisoft_logo.webp?width=690&quality=85&format=jpg&auto=webp)

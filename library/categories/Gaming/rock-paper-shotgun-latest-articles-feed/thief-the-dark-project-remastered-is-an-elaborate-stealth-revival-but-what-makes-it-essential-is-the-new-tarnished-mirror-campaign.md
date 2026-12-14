@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/thief-the-dark-project-remastered-is-an-
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.284403096Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/20261202121937_1.jpg?width=690&quality=85&format=jpg&auto=webp)

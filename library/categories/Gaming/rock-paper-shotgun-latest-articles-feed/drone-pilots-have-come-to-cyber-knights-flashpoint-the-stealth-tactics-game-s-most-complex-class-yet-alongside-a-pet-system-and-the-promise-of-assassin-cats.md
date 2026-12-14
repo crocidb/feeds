@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/drone-pilots-have-come-to-cyber-knights-
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.144920139Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/cyber-knights-drone-pilot.jpg?width=690&quality=85&format=jpg&auto=webp)

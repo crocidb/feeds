@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-mod
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.139075713Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/dow4-unit-painter-dreadnought.jpg?width=690&quality=85&format=jpg&auto=webp)

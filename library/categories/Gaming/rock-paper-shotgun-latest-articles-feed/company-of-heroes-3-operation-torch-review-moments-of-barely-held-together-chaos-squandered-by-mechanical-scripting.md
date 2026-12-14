@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/company-of-heroes-3-operation-torch-revi
 author = "Julian Benson"
 text = ""
 lastupdated = "2026-12-01T09:04:08.161903729Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/company-of-heroes-3-flamethrower.jpg?width=690&quality=85&format=jpg&auto=webp)

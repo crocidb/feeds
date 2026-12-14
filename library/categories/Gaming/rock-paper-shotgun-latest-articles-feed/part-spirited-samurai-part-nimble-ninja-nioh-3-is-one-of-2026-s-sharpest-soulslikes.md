@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/part-spirited-samurai-part-nimble-ninja-
 author = "Jeremy Blum"
 text = ""
 lastupdated = "2026-12-06T21:58:18.280682061Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Nioh-3-Advent-Calendar-2026.png?width=690&quality=85&format=jpg&auto=webp)

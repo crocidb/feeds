@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/clearly-not-everything-has-gone-well-dur
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.158988541Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/fable-lengthy-development-drawing-inspiration-from-other-rpgs-01.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.302177605Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/call-of-duty-hq.jpg?width=690&quality=85&format=jpg&auto=webp)

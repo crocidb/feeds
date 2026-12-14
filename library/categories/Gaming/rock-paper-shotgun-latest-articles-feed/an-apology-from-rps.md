@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/an-apology-from-rps"
 author = "Julian Benson"
 text = ""
 lastupdated = "2026-12-01T09:04:08.156219613Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/rps_welcomepost_2_JcYD937.jpg?width=690&quality=85&format=jpg&auto=webp)

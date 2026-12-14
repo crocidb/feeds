@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/gta-6-launch-drives-combined-23m-downloads-
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.309004547Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/android-gta-vc-mobile-2.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bo
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.264447144Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/arkheron.webp?width=690&quality=85&format=jpg&auto=webp)

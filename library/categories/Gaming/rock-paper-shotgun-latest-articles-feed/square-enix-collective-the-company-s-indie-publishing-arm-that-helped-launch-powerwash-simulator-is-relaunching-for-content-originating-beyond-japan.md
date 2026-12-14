@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indi
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-09T14:47:29.419639590Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Collective.png?width=690&quality=85&format=jpg&auto=webp)

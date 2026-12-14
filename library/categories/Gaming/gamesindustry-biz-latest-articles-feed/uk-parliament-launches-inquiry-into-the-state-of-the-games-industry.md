@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-sta
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-09T14:47:29.265784138Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/james-newcombe-Ro7Rfs4Tb_I-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp)

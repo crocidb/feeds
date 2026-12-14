@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/nearly-500-new-members-joined-women-in-game
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.306250959Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/10-Years_Landscape.png?width=690&quality=85&format=jpg&auto=webp)

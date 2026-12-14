@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/blizzard-form-a-new-team-dedicated-to-th
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.300830908Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/world-of-warcraft-midnight-blizzard-01.jpg?width=690&quality=85&format=jpg&auto=webp)

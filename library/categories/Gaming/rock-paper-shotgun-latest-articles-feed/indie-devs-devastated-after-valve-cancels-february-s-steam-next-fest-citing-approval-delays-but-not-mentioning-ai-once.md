@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/indie-devs-devastated-after-valve-cancel
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-01T14:13:56.555379193Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Next-Fest-27.png?width=690&quality=85&format=jpg&auto=webp)

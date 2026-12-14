@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to
 author = "Lewis Packwood"
 text = ""
 lastupdated = "2026-12-01T09:04:08.300870121Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/rhell.jpg?width=690&quality=85&format=jpg&auto=webp)

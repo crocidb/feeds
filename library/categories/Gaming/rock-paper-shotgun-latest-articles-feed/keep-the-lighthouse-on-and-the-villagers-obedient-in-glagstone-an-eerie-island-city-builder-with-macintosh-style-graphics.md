@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.142062711Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/glagstone.jpg?width=690&quality=85&format=jpg&auto=webp)

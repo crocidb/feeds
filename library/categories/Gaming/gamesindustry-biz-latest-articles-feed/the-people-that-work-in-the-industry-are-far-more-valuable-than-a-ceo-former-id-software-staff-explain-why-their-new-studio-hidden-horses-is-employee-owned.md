@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-fa
 author = "Alex Forbes-Calvin"
 text = ""
 lastupdated = "2026-12-06T21:58:18.406362367Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Hidden-Horses-logo.png?width=690&quality=85&format=jpg&auto=webp)

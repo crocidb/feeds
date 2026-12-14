@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-anot
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.410168271Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/GioGqDhWsAA1wO3.jpg?width=690&quality=85&format=jpg&auto=webp)

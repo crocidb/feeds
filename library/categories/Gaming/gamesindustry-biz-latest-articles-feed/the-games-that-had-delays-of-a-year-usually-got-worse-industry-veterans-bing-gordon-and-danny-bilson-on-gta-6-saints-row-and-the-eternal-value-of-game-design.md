@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-09T14:47:29.267090052Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Grand-Theft-Auto-VI_20261206232050_.jpg?width=690&quality=85&format=jpg&auto=webp)

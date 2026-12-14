@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-int
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.390904292Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/ed7a7b2c-9e5f-4d98-9bb9-bfacb5c828db-1796036579-(1).jpg?width=690&quality=85&format=jpg&auto=webp)

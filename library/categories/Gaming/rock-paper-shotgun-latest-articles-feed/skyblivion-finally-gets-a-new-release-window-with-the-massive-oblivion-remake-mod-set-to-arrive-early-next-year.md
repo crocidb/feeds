@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/skyblivion-finally-gets-a-new-release-wi
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T14:13:56.561724567Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/skyblivion-developer-claims-oblivion-remake-mod-being-rushed-out-of-the-door-01.jpg?width=690&quality=85&format=jpg&auto=webp)

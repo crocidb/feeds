@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/british-esports-federation-and-loughborough
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.398523720Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/appg.jpg?width=690&quality=85&format=jpg&auto=webp)

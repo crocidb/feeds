@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-pa
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.268374017Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/bernd-dittrich-pYlBAu3de0w-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp)

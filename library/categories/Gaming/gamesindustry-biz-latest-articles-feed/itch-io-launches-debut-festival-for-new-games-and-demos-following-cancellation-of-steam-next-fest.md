@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-game
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.407716452Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Itch.io_logo.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/grasshopper-manufacture-has-filed-a-new-
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-09T14:47:29.416974890Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Dandy.png?width=690&quality=85&format=jpg&auto=webp)

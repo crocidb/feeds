@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-me
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-10T14:40:55.833853261Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/electronic-arts-logo.png?width=690&quality=85&format=jpg&auto=webp)

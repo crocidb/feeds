@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/expectations-have-changed-unknown-worlds
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.302100112Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/1.-SN2_Tar-Trek-Update_PR-Release.jpg?width=690&quality=85&format=jpg&auto=webp)

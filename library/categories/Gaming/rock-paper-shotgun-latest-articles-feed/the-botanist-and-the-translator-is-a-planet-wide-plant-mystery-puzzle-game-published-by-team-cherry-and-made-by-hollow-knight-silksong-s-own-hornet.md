@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-pla
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.133116367Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/the-botanist-and-the-translator.jpg?width=690&quality=85&format=jpg&auto=webp)

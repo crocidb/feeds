@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/despite-seemingly-healthy-margins-crusad
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.292008094Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/crusader-kings-3-by-god-alone-key-art.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ub
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.299600473Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/best-immersive-sims-dishonored-2.jpg?width=690&quality=85&format=jpg&auto=webp)

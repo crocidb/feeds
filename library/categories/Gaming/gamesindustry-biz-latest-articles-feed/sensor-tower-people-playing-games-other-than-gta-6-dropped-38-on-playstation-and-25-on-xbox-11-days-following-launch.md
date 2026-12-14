@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/sensor-tower-people-playing-games-other-tha
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.395882991Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/sophscreenshotgta6_4NhY8l9.jpg?width=690&quality=85&format=jpg&auto=webp)

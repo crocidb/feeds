@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/all-the-rps-supporter-rewards-for-novemb
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-06T21:58:18.294525434Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/rps_welcomepost_2_JcYD937.jpg?width=690&quality=85&format=jpg&auto=webp)

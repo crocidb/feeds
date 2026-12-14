@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-09T14:47:29.428782042Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-jason-and-lucia-swamp-love-01.jpg?width=690&quality=85&format=jpg&auto=webp)

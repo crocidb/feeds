@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/activision-qa-worker-union-secure-guaran
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.275532902Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/call-of-duty-modern-warfare-4-beta-dates-01.jpg?width=690&quality=85&format=jpg&auto=webp)

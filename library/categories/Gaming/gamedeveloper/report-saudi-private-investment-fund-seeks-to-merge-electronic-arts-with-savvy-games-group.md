@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/business/report-saudi-private-investment-fu
 author = "Imran Khan"
 text = ""
 lastupdated = "2026-12-10T14:40:56.824667330Z"
-seen = false
+seen = true
 +++
 

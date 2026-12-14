@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-year
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.292941122Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/metro-gamecentra-1024x542.webp?width=690&quality=85&format=jpg&auto=webp)

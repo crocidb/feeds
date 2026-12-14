@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/teardown-takes-a-hard-right-away-from-be
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-09T14:47:29.410626017Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/teardown-rally.jpg?width=690&quality=85&format=jpg&auto=webp)

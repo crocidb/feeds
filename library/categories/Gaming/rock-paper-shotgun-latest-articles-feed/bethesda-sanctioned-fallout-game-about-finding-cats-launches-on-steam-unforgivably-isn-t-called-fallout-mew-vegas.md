@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-f
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-10T14:40:55.709166622Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/fallout-a-wasteland-full-of-cats-out-01.jpg?width=690&quality=85&format=jpg&auto=webp)

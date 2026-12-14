@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-b
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.127288361Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/subnautica-2-tar-trek.jpg?width=690&quality=85&format=jpg&auto=webp)

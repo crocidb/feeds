@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.131640694Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/warframe-tau.jpg?width=690&quality=85&format=jpg&auto=webp)

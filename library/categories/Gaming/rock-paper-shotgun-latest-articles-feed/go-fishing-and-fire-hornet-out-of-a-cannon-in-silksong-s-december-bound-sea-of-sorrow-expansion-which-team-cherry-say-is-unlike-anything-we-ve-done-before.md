@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cann
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-01T09:04:08.140503387Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Hollow-Knight-Silksong-Sea-of-Sorrow-trailer-reveal.jpeg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-
 author = "Vikki Blake"
 text = ""
 lastupdated = "2026-12-01T09:04:08.287708774Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/mindseye-update.png?width=690&quality=85&format=jpg&auto=webp)

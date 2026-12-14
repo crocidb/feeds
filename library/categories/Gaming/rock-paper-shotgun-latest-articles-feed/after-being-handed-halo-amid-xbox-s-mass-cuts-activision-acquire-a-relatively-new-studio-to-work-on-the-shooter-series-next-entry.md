@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.261414512Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/halo-campaign-evolved-apprent-halo-studios-layoffs-01.jpg?width=690&quality=85&format=jpg&auto=webp)

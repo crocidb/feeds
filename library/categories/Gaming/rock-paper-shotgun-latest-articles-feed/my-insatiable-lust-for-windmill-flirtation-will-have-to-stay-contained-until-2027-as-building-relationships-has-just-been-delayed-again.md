@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/my-insatiable-lust-for-windmill-flirtati
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-09T14:47:29.407955598Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/building-relationships-delayed-again-2027-01.jpg?width=690&quality=85&format=jpg&auto=webp)

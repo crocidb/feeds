@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-i
 author = "Lewis Packwood"
 text = ""
 lastupdated = "2026-12-06T21:58:18.393425631Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/indie-collectives.png?width=690&quality=85&format=jpg&auto=webp)

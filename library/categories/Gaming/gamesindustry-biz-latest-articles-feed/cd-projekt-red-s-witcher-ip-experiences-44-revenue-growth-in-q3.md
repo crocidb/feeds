@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-r
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.295634312Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/ffc6d43b9db463986164fd01edf037ee_q90_1280x720.png?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-10T14:40:55.835136186Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Screenshot-2025-03-27-at-18.58.35.png?width=690&quality=85&format=jpg&auto=webp)

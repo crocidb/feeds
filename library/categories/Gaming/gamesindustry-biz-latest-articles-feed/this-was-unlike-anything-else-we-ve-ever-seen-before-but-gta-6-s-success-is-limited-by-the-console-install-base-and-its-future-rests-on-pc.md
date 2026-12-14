@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/this-was-unlike-anything-else-weve-ever-see
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-01T09:04:08.303561459Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-headline-launch-gallery-1.jpg?width=690&quality=85&format=jpg&auto=webp)

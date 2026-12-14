@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/delving-through-databases-has-never-been
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-06T21:58:18.251242154Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/TR-49-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

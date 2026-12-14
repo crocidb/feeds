@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/nielseniq-gta-6-boosts-uk-games-retail-reve
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.307581713Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/jason-lucia-bank.png?width=690&quality=85&format=jpg&auto=webp)

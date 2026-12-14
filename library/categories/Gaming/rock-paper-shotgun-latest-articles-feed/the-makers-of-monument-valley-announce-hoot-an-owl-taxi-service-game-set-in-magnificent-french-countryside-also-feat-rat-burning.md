@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-h
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-10T14:40:55.707803528Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Jar-Chaos.jpg?width=690&quality=85&format=jpg&auto=webp)

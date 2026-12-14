@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/dispatch-season-2-is-on-the-way-adhoc-co
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.258907512Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/dispatch-invisigal-will-remember-that.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.403765028Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/arcade-crew.png?width=690&quality=85&format=jpg&auto=webp)

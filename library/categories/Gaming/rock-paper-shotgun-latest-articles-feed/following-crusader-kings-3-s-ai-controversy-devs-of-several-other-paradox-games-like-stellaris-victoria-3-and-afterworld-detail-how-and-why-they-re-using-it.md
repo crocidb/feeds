@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/following-crusader-king-3s-ai-controvers
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-09T14:47:29.413149537Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/afterworld-cult.jpg?width=690&quality=85&format=jpg&auto=webp)

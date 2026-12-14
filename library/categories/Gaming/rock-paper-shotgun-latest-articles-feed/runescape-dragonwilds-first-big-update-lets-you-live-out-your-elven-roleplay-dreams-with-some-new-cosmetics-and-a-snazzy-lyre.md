@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-l
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-09T14:47:29.415666856Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/runescape-dragonwilds-luminance.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporat
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.118919805Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/bioware-staff-canadian-gov-support-01.jpg?width=690&quality=85&format=jpg&auto=webp)

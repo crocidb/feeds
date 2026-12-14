@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-s
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-09T14:47:29.424798508Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/marvel-iron-man-steam-genai-disclosure-briefly-gone-01.jpg?width=690&quality=85&format=jpg&auto=webp)

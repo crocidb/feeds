@@ -6,7 +6,7 @@ url = "https://xn--gckvb8fzb.com/how-i-publish-this-website/"
 author = "marius@xn--gckvb8fzb.com (Marius)"
 text = ""
 lastupdated = "2026-12-06T21:58:19.877343543Z"
-seen = false
+seen = true
 +++
 
 **Pro tip:** If you have no interest in all the details, feel free to skip ahead to the [Summary](#summary) for a digestible *tl;dr*.

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-la
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.266697410Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Trailer-Screenshots_04---edited.jpg?width=690&quality=85&format=jpg&auto=webp)

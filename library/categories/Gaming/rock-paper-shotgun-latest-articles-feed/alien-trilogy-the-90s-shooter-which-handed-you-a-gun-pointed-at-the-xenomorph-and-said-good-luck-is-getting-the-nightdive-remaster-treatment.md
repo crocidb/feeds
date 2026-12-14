@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-hand
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.257618498Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/alien-trilogy-definitive-edition-nightdive-01.jpg?width=690&quality=85&format=jpg&auto=webp)

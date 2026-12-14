@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/ea-sports-fc-27-adds-ai-recreated-voice-of-
 author = "Vikki Blake"
 text = ""
 lastupdated = "2026-12-01T09:04:08.310324351Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Screenshot-2026-11-25-at-20.38.28.png?width=690&quality=85&format=jpg&auto=webp)

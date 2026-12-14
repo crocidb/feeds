@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-liv
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.130251579Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/star-wars-old-republic.jpg?width=690&quality=85&format=jpg&auto=webp)

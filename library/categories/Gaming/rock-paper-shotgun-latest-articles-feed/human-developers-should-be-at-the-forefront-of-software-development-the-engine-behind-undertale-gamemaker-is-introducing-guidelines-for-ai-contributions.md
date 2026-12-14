@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/human-developers-should-be-at-the-forefr
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.297094893Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gamemaker_IPuHa68.jpg?width=690&quality=85&format=jpg&auto=webp)

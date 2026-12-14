@@ -6,6 +6,6 @@ url = "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwo
 author = "Imran Khan"
 text = ""
 lastupdated = "2026-12-10T14:40:56.825942494Z"
-seen = false
+seen = true
 +++
 

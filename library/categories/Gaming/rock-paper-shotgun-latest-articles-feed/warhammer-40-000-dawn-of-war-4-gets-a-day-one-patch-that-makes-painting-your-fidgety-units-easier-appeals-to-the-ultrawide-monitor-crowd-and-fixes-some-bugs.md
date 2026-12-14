@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-day
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.271757578Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/warhammer-40k-dawn-of-war-4-01.jpg?width=690&quality=85&format=jpg&auto=webp)

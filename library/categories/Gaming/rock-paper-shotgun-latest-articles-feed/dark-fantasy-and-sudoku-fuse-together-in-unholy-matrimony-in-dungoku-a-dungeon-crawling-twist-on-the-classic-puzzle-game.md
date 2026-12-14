@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/dark-fantasy-and-sudoku-fuse-together-in
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.147731407Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/dungoku.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-10T14:40:55.711967881Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/20261208110952_1.jpg?width=690&quality=85&format=jpg&auto=webp)

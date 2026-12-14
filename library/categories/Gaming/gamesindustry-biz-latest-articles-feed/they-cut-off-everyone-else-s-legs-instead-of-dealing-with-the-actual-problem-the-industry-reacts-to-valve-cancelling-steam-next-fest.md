@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of
 author = "Alex Forbes-Calvin"
 text = ""
 lastupdated = "2026-12-06T21:58:18.413921506Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/next-fest-cancellation.png?width=690&quality=85&format=jpg&auto=webp)

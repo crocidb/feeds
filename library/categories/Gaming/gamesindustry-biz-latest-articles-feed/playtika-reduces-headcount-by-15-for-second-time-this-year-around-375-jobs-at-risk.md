@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.386801829Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Playtika.webp?width=690&quality=85&format=jpg&auto=webp)

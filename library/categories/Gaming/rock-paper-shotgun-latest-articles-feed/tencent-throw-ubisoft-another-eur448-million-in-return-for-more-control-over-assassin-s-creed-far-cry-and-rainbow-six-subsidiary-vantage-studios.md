@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-millio
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-10T14:40:55.699342703Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/black-flag-gold-outfit.png?width=690&quality=85&format=jpg&auto=webp)

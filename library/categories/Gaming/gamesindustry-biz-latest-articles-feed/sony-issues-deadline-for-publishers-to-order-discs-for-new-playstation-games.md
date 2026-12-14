@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-orde
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.251583767Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/PS5-rafal-jedrzejek-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp)

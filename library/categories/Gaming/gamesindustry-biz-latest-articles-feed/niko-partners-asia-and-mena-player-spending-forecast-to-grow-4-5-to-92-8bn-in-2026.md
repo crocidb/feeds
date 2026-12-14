@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.415138910Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/globe.jpg?width=690&quality=85&format=jpg&auto=webp)

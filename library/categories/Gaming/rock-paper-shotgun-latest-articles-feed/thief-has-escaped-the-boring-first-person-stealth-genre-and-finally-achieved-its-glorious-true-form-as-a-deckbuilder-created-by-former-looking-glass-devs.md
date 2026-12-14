@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/thief-has-escaped-the-boring-first-perso
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.270492844Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Thief_ROA_KeyArt_NoLogo_3840-x-2160.jpg?width=690&quality=85&format=jpg&auto=webp)

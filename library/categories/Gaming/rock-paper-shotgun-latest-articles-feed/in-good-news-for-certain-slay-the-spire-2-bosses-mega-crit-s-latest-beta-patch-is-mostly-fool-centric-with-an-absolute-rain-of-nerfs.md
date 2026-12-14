@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/in-good-news-for-certain-slay-the-spire-
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.164616248Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/slay-the-spire-2_DAhafo5.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-cr
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.246121065Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/whos-aller.jpg?width=690&quality=85&format=jpg&auto=webp)

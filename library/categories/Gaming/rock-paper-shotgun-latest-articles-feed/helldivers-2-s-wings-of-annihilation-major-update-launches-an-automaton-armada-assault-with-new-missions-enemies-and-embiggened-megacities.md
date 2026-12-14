@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-majo
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-09T14:47:29.420893114Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/helldivers-2-major-update-wings-of-annihilation-01.jpg?width=690&quality=85&format=jpg&auto=webp)

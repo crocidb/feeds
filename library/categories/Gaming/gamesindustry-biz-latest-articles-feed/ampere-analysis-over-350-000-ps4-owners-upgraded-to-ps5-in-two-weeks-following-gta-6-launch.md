@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgr
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-10T14:40:55.832583277Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/GTA-6-gaming-1200x675.webp?width=690&quality=85&format=jpg&auto=webp)

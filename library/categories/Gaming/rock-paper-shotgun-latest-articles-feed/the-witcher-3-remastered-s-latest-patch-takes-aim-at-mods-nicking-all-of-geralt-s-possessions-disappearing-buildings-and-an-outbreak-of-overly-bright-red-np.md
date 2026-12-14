@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-witcher-3-remastereds-latest-patch-t
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.153499604Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/wiedzmin-3-remastered-headline-steam2.jpg?width=690&quality=85&format=jpg&auto=webp)

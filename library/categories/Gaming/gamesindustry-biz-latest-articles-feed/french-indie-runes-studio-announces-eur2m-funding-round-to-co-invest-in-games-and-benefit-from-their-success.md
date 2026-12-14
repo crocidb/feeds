@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-fund
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-01T14:13:56.094721033Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/wardens-of-avalon.png?width=690&quality=85&format=jpg&auto=webp)

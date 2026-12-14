@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/eve-online-developers-fenris-creations-t
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-01T14:13:56.559149047Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/EVE-Online.png?width=690&quality=85&format=jpg&auto=webp)

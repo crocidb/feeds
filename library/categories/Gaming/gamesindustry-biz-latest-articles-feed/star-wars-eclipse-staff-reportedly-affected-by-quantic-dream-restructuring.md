@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/star-wars-eclipse-staff-reportedly-affected
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T14:13:56.090759350Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/eclipse_VYeM4uU.jpg?width=690&quality=85&format=jpg&auto=webp)

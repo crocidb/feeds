@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-09T14:47:29.403686136Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/assetto-corsa-evo-free-roam-mode-debut-01.jpg?width=690&quality=85&format=jpg&auto=webp)

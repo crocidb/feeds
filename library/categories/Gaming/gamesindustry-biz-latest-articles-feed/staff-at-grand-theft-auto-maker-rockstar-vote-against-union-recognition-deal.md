@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/staff-at-grand-theft-auto-maker-rockstar-vo
 author = "Alex Forbes-Calvin"
 text = ""
 lastupdated = "2026-12-01T09:04:08.304926223Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6_S2BF1hr.jpg?width=690&quality=85&format=jpg&auto=webp)

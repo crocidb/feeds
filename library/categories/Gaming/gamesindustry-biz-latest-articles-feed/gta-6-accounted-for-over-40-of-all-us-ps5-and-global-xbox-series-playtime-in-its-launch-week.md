@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-a
 author = "Vikki Blake"
 text = ""
 lastupdated = "2026-12-01T09:04:08.289017709Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-drinks.webp?width=690&quality=85&format=jpg&auto=webp)

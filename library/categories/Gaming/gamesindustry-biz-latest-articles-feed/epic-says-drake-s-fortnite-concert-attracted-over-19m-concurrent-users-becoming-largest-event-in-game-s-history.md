@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.269678132Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/image001_aCDrhfW.jpg?width=690&quality=85&format=jpg&auto=webp)

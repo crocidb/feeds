@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-10T14:40:55.710566486Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/wartales_4qS26XO.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-includi
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-06T21:58:18.401220109Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/xbox-series-x_lxcHHt4.png?width=690&quality=85&format=jpg&auto=webp)

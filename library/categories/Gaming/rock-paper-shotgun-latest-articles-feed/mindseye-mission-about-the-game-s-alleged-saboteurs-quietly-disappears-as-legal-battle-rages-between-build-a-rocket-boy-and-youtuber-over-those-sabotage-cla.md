@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.278146332Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/mindseye-blacklisted-mission-alleged-sabotage-theme-01.jpg?width=690&quality=85&format=jpg&auto=webp)

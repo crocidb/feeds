@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/guns-of-eschaton-the-occultic-western-so
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-09T14:47:29.411903642Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/guns-of-eschaton-launch.jpg?width=690&quality=85&format=jpg&auto=webp)

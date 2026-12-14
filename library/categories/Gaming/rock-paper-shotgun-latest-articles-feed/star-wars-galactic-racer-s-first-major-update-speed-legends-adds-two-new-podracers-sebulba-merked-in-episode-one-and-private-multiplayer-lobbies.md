@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-up
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-07T10:57:54.936772611Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/star-wars-galactic-racer-review-05.jpg?width=690&quality=85&format=jpg&auto=webp)

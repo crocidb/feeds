@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-01T09:04:08.299582055Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/story-of-seasons_UP6Fm1B.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/this-isnt-a-sign-to-retreat-rockstars-hi
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.154914648Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-art.jpg?width=690&quality=85&format=jpg&auto=webp)

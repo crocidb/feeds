@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.384155149Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/overwatch_loot_box.jpg?width=690&quality=85&format=jpg&auto=webp)

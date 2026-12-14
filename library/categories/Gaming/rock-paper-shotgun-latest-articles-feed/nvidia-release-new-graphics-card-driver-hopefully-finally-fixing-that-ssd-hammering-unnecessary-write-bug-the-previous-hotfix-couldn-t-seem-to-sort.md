@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/nvidia-release-new-graphics-card-driver-
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.160538055Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/nvidia-dlss-4-5-ray-reconstruction-announced-01.jpg?width=690&quality=85&format=jpg&auto=webp)

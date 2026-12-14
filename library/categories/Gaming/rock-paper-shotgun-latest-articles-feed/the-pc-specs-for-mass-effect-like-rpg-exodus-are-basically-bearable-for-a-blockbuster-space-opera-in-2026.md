@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-ex
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.135980376Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/exodus-headline-steam.jpg?width=690&quality=85&format=jpg&auto=webp)

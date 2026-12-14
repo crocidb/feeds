@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/itchio-are-hosting-a-new-games-demos-and
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.288223770Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/itchio-logo.jpg?width=690&quality=85&format=jpg&auto=webp)

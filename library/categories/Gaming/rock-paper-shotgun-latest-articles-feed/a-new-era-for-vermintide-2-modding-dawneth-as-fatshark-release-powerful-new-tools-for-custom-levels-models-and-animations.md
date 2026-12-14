@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/a-new-era-for-vermintide-2-modding-dawne
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T09:04:08.143468875Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/vermintide-2.png?width=690&quality=85&format=jpg&auto=webp)

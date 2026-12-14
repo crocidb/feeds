@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-re
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-10T14:40:55.704931020Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/kotor-revan.jpg?width=690&quality=85&format=jpg&auto=webp)

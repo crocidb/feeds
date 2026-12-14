@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/we-carve-we-crave-roadwarden-developer-m
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.267981744Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/roadless-key-art-4k.png?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismis
 author = "Seth Roe"
 text = ""
 lastupdated = "2026-12-07T10:57:55.134831509Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/pexels-mikhail-nilov-8297216.jpg?width=690&quality=85&format=jpg&auto=webp)

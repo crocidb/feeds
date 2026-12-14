@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-bran
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-06T21:58:18.392192287Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/pc-gaming-show_DpqhYOR.jpg?width=690&quality=85&format=jpg&auto=webp)

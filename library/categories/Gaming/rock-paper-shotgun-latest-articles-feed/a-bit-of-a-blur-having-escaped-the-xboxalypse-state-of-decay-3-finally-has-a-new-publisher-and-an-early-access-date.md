@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxa
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.279406887Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=690&quality=85&format=jpg&auto=webp)

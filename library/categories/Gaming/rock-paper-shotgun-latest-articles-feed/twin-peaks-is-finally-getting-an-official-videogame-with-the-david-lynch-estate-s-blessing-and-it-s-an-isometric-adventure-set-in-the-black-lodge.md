@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-officia
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-10T14:40:55.702076692Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/twin-peaks-statue.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-e
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-09T14:47:29.260771249Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Copy-of-IGN-Fan-Fest-2027---Sponsorship-Opportunities.png?width=690&quality=85&format=jpg&auto=webp)

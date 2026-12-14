@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.248685425Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/forager-kingdoms.jpg?width=690&quality=85&format=jpg&auto=webp)

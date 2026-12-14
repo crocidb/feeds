@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-01T09:04:08.296950696Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/gta-6-logo-outline.png?width=690&quality=85&format=jpg&auto=webp)

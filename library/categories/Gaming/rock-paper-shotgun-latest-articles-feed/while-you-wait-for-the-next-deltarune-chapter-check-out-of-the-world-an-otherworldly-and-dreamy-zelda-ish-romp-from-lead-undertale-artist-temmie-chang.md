@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-ch
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.128830045Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/of-the-world.jpg?width=690&quality=85&format=jpg&auto=webp)

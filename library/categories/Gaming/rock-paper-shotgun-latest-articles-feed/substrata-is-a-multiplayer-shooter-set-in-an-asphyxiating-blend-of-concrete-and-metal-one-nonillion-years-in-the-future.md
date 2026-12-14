@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/substrata-is-a-multiplayer-shooter-set-i
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-10T14:40:55.706369214Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/substrata.jpg?width=690&quality=85&format=jpg&auto=webp)

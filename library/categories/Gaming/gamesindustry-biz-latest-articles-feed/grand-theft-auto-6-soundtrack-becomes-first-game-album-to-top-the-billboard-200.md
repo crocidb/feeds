@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first
 author = "Vikki Blake"
 text = ""
 lastupdated = "2026-12-01T09:04:08.290332163Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Jason_and_Lucia_08.jpg?width=690&quality=85&format=jpg&auto=webp)

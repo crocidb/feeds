@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/youd-be-nuts-to-take-on-all-of-that-in-the-
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-01T09:04:08.315643099Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/massive_FABLE_Gamescom2026_Official_Quest_Gameplay_Screenshot_Bowerstone_4_K_No_Logo_977a45ca54.webp?width=690&quality=85&format=jpg&auto=webp)

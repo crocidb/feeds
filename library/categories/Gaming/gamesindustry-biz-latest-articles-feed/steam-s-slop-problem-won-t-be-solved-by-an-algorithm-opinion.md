@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-al
 author = "Rob Fahey"
 text = ""
 lastupdated = "2026-12-06T21:58:18.389611147Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Screenshot-2026-12-04-110506.png?width=690&quality=85&format=jpg&auto=webp)

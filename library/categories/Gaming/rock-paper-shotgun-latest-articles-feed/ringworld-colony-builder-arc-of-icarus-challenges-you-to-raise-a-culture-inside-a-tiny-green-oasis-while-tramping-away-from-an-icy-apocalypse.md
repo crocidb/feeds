@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/ringworld-colony-builder-arc-of-icarus-c
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.283171891Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/arc-of-icarus.jpg?width=690&quality=85&format=jpg&auto=webp)

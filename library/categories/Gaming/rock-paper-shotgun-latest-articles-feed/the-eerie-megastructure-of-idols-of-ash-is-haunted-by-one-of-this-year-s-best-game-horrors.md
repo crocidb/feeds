@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/the-eerie-megastructure-of-idols-of-ash-
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-01T14:13:56.556658777Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Idols-of-Ash-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

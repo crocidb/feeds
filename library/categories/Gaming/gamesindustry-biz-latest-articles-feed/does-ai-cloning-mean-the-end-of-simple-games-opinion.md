@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/does-ai-cloning-mean-the-end-of-simple-game
 author = "Christian Fonnesbech"
 text = ""
 lastupdated = "2026-12-06T21:58:18.397184095Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/marc-belver-colomer-eZewFVKZbU8-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp)

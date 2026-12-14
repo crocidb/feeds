@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platfo
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.405092932Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/steam_ROoZJs3.jpg?width=690&quality=85&format=jpg&auto=webp)

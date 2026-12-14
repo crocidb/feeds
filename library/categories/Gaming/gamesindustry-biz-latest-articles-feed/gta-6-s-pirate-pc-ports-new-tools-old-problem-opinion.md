@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-proble
 author = "Rob Fahey"
 text = ""
 lastupdated = "2026-12-01T09:04:08.298249691Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Jason_and_Lucia_08.jpg?width=690&quality=85&format=jpg&auto=webp)

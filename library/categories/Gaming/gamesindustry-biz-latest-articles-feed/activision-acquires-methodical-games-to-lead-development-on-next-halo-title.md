@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lea
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.385458225Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/images-(17).jpg?width=690&quality=85&format=jpg&auto=webp)

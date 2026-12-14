@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-
 author = "Lewis Packwood"
 text = ""
 lastupdated = "2026-12-09T14:47:29.252981021Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Shamash.png?width=690&quality=85&format=jpg&auto=webp)

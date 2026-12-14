@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commerc
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.388199363Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/godot-foundation-w4-games-consoles.jpg?width=690&quality=85&format=jpg&auto=webp)

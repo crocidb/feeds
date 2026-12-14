@@ -1,0 +1,47 @@
++++
+title = "Backblaze Customer Found a ‘Tracking Pixel’ That Sent User File Names to LinkedIn"
+description = "Scharon Harding, with an eye-opener at Ars Technica:Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user [reported](https://bsky.app/profile/simon.overgrown.garden"
+date = "2026-12-10T15:54:47Z"
+url = "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+author = "John Gruber"
+text = ""
+lastupdated = "2026-12-13T17:22:35.222953309Z"
+seen = false
++++
+
+Scharon Harding, with an eye-opener at Ars Technica:
+
+>
+>
+> Backblaze says it has removed a tracking tool from its B2 cloud storage service that was sending the metadata of users’ files to LinkedIn. Last month, a Bluesky user [reported](https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b) finding “multiple trackers loaded on the interface for browsing uploaded files, including one for LinkedIn” on the enterprise storage service. Security researcher Simon Fondrie-Teitler shared purported screenshots showing the behavior when accessing B2’s file browsing page. He explained:
+>
+>
+> >
+> >
+> > It sends data to `https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g` when you click on the name of a file. But what is it sending? At first it looks like random or garbage data. But if you run the data through a base64 decode and then a gzip decompression, it reveals a JSON blob with a decent bit of metadata. At the bottom, in the `attributes` section, is `ata-file-details-name` with the clicked filename (it includes path data if the file isn’t at the top level). It also includes `data-file-details-id` with details about when the file was uploaded.
+> >
+> >
+>
+>
+>
+> The post made its way [to Reddit](https://www.reddit.com/r/backblaze/comments/1ya3iol/comment/19tiuk640ft7l/) this month, and this week, Backblaze CEO Gleb Budman [said](https://www.reddit.com/r/backblaze/s/LSeD2ae8nc) that the third-party tool “has been removed from the signed-in portions of our website, thus resolving that issue.” [...] In another post, Budman [said](https://www.reddit.com/r/backblaze/s/CN68tcchb2) that this problem “was neither intentional, nor a hack.”
+>
+>
+
+I bet that’s true. And while intentions matter, and security vulnerabilities matter, what matters most is practical results. And the practical result of Backblaze participating in the surveillance advertising racket is that they accidentally exposed sensitive customer metadata to, of all fucking places, LinkedIn.
+
+If Backblaze had never participated in the advertising racket, this wouldn’t have happened. The ads only serve to benefit Backblaze. Backblaze chose to do something risky, made a mistake, and customers’ data was exposed. That’s it.
+
+Calling these things “tracking pixels” is one of the great feats of euphemistic sophistry of our times. A real pixel is so tiny. Just one tiny light element on a display. Over time they’ve literally gotten smaller. It sounds like a virtual flake of dust. Just a pixel. But these things aren’t “pixels” at all. Everyone should stop calling them that, and as soon as you hear anyone talk about “tracking pixels”, you should check your pocket for your wallet, because you’re in the presence of a thief. It’s programmatic tracking *code*. When you agree to embed a “tracking pixel”, you’re agreeing to embed and execute tracking software that you didn’t write and don’t control into your website or app. And websites and apps that embed one “tracking pixel” almost invariably embed dozens or even hundreds of them. If you’ve ever examined the reports from privacy-protecting browser extensions, you know it’s a veritable mess of spaghetti code. Nobody running dozens of advertising trackers could possibly understand the actual implications of what’s being shared with whom.
+
+Back to Harding:
+
+>
+>
+> Notably, this isn’t the first time Backblaze has been revealed to have sent users’ metadata to third parties, seemingly inadvertently. In 2021, Backblaze said it accidentally added a Facebook advertising pixel to post-login pages on its website. In a [blog post](https://www.backblaze.com/blog/privacy-update-third-party-tracking/), Yev Pusin, Backblaze’s head of communications and community, said that this was the result of a new campaign within Google Tag Manager, which Backblaze used to deploy third-party code, accidentally configuring a Facebook pixel to run on signed-in Backblaze websites.
+>
+>
+
+That makes this latest privacy breach not a fluke or surprise at all. It’s a natural reoccurring event, like a destructive storm hitting. The actual incident isn’t predictable but the fact that such incidents will occasionally happen *is* predictable. If you don’t want to get hit by an occasional hurricane, you need to move out of Florida. If you don’t want your users’ privacy to be breached by surveillance ad tracking, don’t run *any* surveillance ads.
+
+[ ★ ](https://daringfireball.net/linked/2026/12/10/backblaze-tracking-pixel)

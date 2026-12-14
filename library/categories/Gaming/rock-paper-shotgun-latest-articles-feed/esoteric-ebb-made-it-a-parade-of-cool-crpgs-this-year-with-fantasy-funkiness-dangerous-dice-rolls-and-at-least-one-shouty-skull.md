@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/esoteric-ebb-made-it-a-parade-of-cool-cr
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-10T14:40:55.700645288Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Esoteric-Ebb-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

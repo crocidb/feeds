@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/gaggles-of-geralts-can-grapple-in-a-pvp-
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.264083190Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/witcher-3-online-mod-pvp-arena-update-02.webp?width=690&quality=85&format=jpg&auto=webp)

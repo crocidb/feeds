@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bar
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.261974004Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/jonas-leupe-o0A5BpHxziU-unsplash.jpg?width=690&quality=85&format=jpg&auto=webp)

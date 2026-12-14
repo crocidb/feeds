@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charmi
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.253769503Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Thousand-Hells-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

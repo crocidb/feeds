@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/deltarune-chapter-5-delivers-a-final-goo
 author = "Callum Williams"
 text = ""
 lastupdated = "2026-12-06T21:58:18.262713136Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Deltarune-Chapter-5-Advent-Calendar-2026.png?width=690&quality=85&format=jpg&auto=webp)

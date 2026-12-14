@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/dino-patti-playdeads-lawyers-were-ruthless-
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.394668436Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/limbo-game-wallpaper-12-1920x1080-2.jpg.webp?width=690&quality=85&format=jpg&auto=webp)

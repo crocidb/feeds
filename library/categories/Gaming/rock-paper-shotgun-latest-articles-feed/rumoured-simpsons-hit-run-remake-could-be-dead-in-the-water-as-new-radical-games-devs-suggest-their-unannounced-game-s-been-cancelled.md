@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/rumoured-simpsons-hit-run-remake-could-b
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.137489989Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/simpsons-hit-and-run.large.jpg?width=690&quality=85&format=jpg&auto=webp)

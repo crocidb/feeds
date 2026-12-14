@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/gamemaker-adopts-godot-engine-projects-ai-c
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.412629261Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/capsule_616x353-(1).jpg?width=690&quality=85&format=jpg&auto=webp)

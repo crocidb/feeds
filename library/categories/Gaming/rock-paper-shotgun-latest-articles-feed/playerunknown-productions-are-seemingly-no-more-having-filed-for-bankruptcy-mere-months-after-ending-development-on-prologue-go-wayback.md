@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.247402781Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/prologue-go-wayback_KBSoguq.jpg?width=690&quality=85&format=jpg&auto=webp)

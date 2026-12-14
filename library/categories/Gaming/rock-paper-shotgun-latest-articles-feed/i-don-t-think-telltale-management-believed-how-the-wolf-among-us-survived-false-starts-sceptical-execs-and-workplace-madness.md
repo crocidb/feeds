@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/i-dont-think-telltale-management-believe
 author = "James Nouch"
 text = ""
 lastupdated = "2026-12-09T14:47:29.414400251Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Telltale-History-Wolf-Shot-02.jpg?width=690&quality=85&format=jpg&auto=webp)

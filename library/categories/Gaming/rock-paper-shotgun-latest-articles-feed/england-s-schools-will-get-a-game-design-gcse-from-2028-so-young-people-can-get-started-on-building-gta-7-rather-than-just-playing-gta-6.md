@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-g
 author = "Ashley Schofield"
 text = ""
 lastupdated = "2026-12-06T21:58:18.303344807Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Game-Design-GCSE.png?width=690&quality=85&format=jpg&auto=webp)

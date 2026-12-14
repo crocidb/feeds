@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/your-mothership-is-a-giant-pinball-machi
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.149210882Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/appulse.jpg?width=690&quality=85&format=jpg&auto=webp)

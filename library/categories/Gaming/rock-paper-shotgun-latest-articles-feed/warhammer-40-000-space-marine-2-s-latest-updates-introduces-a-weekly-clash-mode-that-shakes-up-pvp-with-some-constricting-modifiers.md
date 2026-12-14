@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-u
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.152071730Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/warhammer-40k-space-marine-2-decimation.jpg?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/ardenfall-with-its-morrowind-like-world-
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-09T14:47:29.409300252Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/ardenfall.jpg?width=690&quality=85&format=jpg&auto=webp)

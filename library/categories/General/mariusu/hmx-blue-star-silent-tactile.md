@@ -6,7 +6,7 @@ url = "https://xn--gckvb8fzb.com/hmx-blue-star-silent-tactile/"
 author = "marius@xn--gckvb8fzb.com (Marius)"
 text = ""
 lastupdated = "2026-12-10T14:40:57.121922127Z"
-seen = false
+seen = true
 +++
 
 I recently picked up the HMX Blue Star Silent Tactile switches at Yushakobo, a physical brick-and-mortar mechanical keyboard store in [Tokyo](/travel/japan/), to replace the [KTT x 80Retros GAME 1989 Orange](/ktt-x-80retros-game-1989-orange/) on my [Kunai](/keyboard/#kunai). As I mentioned in its review, the Orange is less than ideal for cafes and open-space offices, as much as I enjoy its dry and *busy* sound. Since I unlearned typing on regular laptop keyboards, however, the Kunai comes with me wherever I go, cafes included. I got two packs of 35, which cover the Kunai’s 42 keys and leave me with 28 spares.

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-09T14:47:29.259541334Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/2271839119_8lBEeTo.jpg?width=690&quality=85&format=jpg&auto=webp)

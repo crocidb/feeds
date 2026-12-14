@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/does-changing-where-games-run-cross-a-le
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.146381713Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/rockstar-new-modding-rules-gta-6-01.jpg?width=690&quality=85&format=jpg&auto=webp)

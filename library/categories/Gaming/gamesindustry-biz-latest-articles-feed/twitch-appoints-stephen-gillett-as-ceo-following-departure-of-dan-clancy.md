@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-06T21:58:18.399863335Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Twitch-00.png?width=690&quality=85&format=jpg&auto=webp)

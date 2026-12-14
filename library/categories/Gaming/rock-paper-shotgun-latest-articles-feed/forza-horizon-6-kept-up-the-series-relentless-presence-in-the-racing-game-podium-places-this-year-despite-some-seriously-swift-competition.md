@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/forza-horizon-6-kept-up-the-series-relen
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-09T14:47:29.423430364Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Forza-Horizon-6-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

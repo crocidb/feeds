@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/what-will-come-after-us-the-talos-princi
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-06T21:58:18.269240039Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/the-talos-principle-3-release-date.jpg?width=690&quality=85&format=jpg&auto=webp)

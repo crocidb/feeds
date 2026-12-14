@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-war
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.256360812Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/dow-4-header.jpg?width=690&quality=85&format=jpg&auto=webp)

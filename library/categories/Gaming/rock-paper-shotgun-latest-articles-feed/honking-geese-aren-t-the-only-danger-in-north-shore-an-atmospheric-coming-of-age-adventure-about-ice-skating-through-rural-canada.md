@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/honking-geese-arent-the-only-danger-in-n
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-06T21:58:18.265348555Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/North-Shore-announcement.png?width=690&quality=85&format=jpg&auto=webp)

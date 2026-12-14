@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to
 author = "Gavin Goslin"
 text = ""
 lastupdated = "2026-12-06T21:58:18.408952547Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/pexels-mikhail-nilov-9301822.jpg?width=690&quality=85&format=jpg&auto=webp)

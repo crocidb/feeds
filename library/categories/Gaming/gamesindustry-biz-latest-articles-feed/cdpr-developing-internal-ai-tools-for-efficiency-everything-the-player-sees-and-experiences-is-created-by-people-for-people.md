@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/cdpr-developing-internal-ai-tools-for-effic
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.256884105Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/witcher-4_h8FtoST.png?width=690&quality=85&format=jpg&auto=webp)

@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-n
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-09T14:47:29.430014216Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/skyrim-mod-sjolthryn-new-land-01.jpg?width=690&quality=85&format=jpg&auto=webp)

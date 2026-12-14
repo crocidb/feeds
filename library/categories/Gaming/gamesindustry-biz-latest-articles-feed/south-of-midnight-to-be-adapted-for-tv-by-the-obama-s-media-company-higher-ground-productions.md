@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-t
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.258249220Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/south-of-midnight_p2o96LN.jpg?width=690&quality=85&format=jpg&auto=webp)

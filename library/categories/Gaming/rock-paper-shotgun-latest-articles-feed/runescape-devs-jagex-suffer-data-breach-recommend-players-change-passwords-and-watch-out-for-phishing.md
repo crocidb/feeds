@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-01T09:04:08.124377833Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/runescape-2026-roadmap-01.jpg?width=690&quality=85&format=jpg&auto=webp)

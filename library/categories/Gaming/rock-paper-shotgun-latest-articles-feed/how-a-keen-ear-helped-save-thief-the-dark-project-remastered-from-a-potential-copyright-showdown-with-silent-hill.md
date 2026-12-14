@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dar
 author = "Edwin Evans-Thirlwell"
 text = ""
 lastupdated = "2026-12-06T21:58:18.260168147Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/20261202130437_1.jpg?width=690&quality=85&format=jpg&auto=webp)

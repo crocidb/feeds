@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/santa-ragiones-horses-gets-a-special-ann
 author = "Mark Warren"
 text = ""
 lastupdated = "2026-12-06T21:58:18.276838098Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/20_vv9ZvUi.png?width=690&quality=85&format=jpg&auto=webp)

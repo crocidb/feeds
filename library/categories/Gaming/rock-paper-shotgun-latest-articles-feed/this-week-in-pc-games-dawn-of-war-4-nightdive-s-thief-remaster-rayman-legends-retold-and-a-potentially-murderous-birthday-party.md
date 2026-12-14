@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nigh
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-01T09:04:08.122947089Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Dawn-of-War-4-AdMech-cinematic.jpg?width=690&quality=85&format=jpg&auto=webp)

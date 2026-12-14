@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/letter-from-the-editors-21-that-game-eve
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-01T09:04:08.167373227Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Mahoney-Oliver-Twist.jpg?width=690&quality=85&format=jpg&auto=webp)

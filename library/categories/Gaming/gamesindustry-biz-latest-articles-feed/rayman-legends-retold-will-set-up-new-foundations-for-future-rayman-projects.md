@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/rayman-legends-retold-will-set-up-new-found
 author = "Alex Forbes-Calvin"
 text = ""
 lastupdated = "2026-12-01T09:04:08.294267518Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Loic-Headshot.jpg?width=690&quality=85&format=jpg&auto=webp)

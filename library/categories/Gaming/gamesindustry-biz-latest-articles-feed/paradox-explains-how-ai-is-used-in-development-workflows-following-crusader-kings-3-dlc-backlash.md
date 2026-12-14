@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-developm
 author = "Sophie McEvoy"
 text = ""
 lastupdated = "2026-12-09T14:47:29.254247466Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/crusader-kings-3-silk-and-silver-release-date-01.webp?width=690&quality=85&format=jpg&auto=webp)

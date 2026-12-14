@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/capcom-will-shut-down-exoprimal-servers-in-
 author = "Vikki Blake"
 text = ""
 lastupdated = "2026-12-01T09:04:08.314297565Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/AA2ibh2S-821792418.jpg?width=690&quality=85&format=jpg&auto=webp)

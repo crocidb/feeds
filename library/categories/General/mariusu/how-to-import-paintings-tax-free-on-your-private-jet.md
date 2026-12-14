@@ -6,7 +6,7 @@ url = "https://xn--gckvb8fzb.com/how-to-import-paintings-tax-free-on-your-privat
 author = "marius@xn--gckvb8fzb.com (Marius)"
 text = ""
 lastupdated = "2026-12-01T09:04:10.285339032Z"
-seen = false
+seen = true
 +++
 
 **Disclaimer:** Everything in here is either public record, court filings, published reporting or the published position of a tax authority. Consult someone with a far fancier office than mine before attempting any of it, ideally the same person who sold you the jet.

@@ -6,7 +6,7 @@ url = "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-no
 author = "Jon Hicks"
 text = ""
 lastupdated = "2026-12-06T21:58:18.382860935Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/usc-bing_edited.jpg?width=690&quality=85&format=jpg&auto=webp)

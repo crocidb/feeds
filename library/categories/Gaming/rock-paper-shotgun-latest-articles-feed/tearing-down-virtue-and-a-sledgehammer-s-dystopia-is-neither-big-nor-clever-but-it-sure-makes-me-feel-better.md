@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/tearing-down-virtue-and-a-sledgehammers-
 author = "James Archer"
 text = ""
 lastupdated = "2026-12-09T14:47:29.432765284Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/Virtue-and-a-Sledgehammer-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp)

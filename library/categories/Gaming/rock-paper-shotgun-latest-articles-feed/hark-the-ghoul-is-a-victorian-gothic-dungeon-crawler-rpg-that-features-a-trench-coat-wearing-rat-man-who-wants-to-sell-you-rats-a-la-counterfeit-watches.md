@@ -6,7 +6,7 @@ url = "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dun
 author = "Oisin Kuhnke"
 text = ""
 lastupdated = "2026-12-01T09:04:08.150694935Z"
-seen = false
+seen = true
 +++
 
 ![](https://assetsio.gnwcdn.com/hark-the-ghoul.jpg?width=690&quality=85&format=jpg&auto=webp)
