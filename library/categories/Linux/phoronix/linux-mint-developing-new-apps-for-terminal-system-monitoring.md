@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-Mint-October-2026"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.643842666Z"
-seen = false
+seen = true
 +++
 
 Linux Mint is out with their October 2026 status report to outline various initiatives they have underway in their lead-up to the Linux Mint 27 stable release happening on/around Christmas...

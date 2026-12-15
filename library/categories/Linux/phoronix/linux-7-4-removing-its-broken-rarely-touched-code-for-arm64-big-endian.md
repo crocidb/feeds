@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-Removes-ARM64-BE"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-21T11:46:09.475834808Z"
-seen = false
+seen = true
 +++
 
 The ARM64 code for Linux 7.4 is stripping away its support for big-endian kernel builds for 64-bit ARM...

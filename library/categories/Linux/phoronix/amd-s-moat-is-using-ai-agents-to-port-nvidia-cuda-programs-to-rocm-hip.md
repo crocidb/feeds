@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-13T17:22:35.902613309Z"
-seen = false
+seen = true
 +++
 
 AMD published an interesting blog post today on one of their newer software projects this year MOAT, which is short for Migration Orchestration via Automated Translation...

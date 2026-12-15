@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1107814/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-19T14:05:14.606870933Z"
-seen = false
+seen = true
 +++
 
 Frank Vandermeiren has [announced](https://forum.manjaro.org/t/the-manjaro-project-e-v-is-now-official/191197) the creation of the Manjaro Project e.V., a nonprofit organization in Germany that is independent of the Manjaro GmbH & Co KG company. This is following a [governance struggle](https://lwn.net/Articles/1063717/) that took place earlier this year between a number of [Manjaro Linux](https://manjaro.org/) contributors and Philip Müller, project lead and CEO of the Manjaro company.

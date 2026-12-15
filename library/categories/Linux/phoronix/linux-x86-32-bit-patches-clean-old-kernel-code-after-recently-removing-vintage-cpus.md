@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-2026-x86-32-bit-Cleanup"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-06T15:07:03.417844250Z"
-seen = false
+seen = true
 +++
 
 With the Linux kernek having phased out i486 CPU support and dropping old AMD Elan SoC code along with removing other obsolete and stagnate 32-bit x86 hardware support, some x86 32-bit clean-ups are proceeding along with being able to make the kernel depend unconditionally now on some features...

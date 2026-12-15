@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/GNU-Automake-1.20"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-08T15:42:36.024451132Z"
-seen = false
+seen = true
 +++
 
 Out today is GNU Automake 1.20 with the new --enable-jobserver option and opting for GPLv3+ licensing...

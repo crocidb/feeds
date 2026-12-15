@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Steam-Survey-October-2026"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.628097373Z"
-seen = false
+seen = true
 +++
 
 Valve just published their Steam Survey results for October and point to a small uptick in Linux gaming use on a relative basis...

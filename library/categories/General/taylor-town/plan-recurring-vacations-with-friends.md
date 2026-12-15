@@ -6,7 +6,7 @@ url = "https://taylor.town/20260519"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-05-26T11:29:04.505711605Z"
-seen = false
+seen = true
 +++
 
 For one week each Summer, my great grandma rented the same Newport Beach house for all our extended family to gather under one roof. Crying babies, drunk adults, religious disputes, sand everywhere, frequent injuries, potato salad, no parking -- it was pandemonium. Each day we somehow stuffed 80+ people in that 2-bedroom house. I miss those days.

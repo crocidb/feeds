@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-01T09:04:09.561285747Z"
-seen = false
+seen = true
 +++
 
 RenkuOS was forked from the BeOS-inspired Haiku operating system in September. Renku is leveraging AI for speeding up development of this operating system and expanding the range of hardware supported, etc. It's now working on improved Vulkan support among other activities...

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/OpenBSD-8.0-Released"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-21T11:46:09.461048435Z"
-seen = false
+seen = true
 +++
 
 Theo de Raadt released OpenBSD 8.0 today as the 61st release of this BSD operating system...

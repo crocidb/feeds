@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/KDE-KWin-Type"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-27T22:33:08.680146516Z"
-seen = false
+seen = true
 +++
 
 Open-source developer Jason Donenfeld known for his work on WireGuard announced today the release of kwin-type. KWin-type is a new Wayland-compatible program for auto-typing text from the standard input under the KWin Wayland compositor...

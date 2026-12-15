@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/VKD3D-Proton-3.2"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-06T21:58:19.535155590Z"
-seen = false
+seen = true
 +++
 
 VKD3D-Proton 3.2 is available today as the newest feature release to this Direct3D 12 implementation atop the Vulkan API that is used by Valve's Steam Play (Proton)...

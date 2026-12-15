@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1106903/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-12T00:42:49.738698036Z"
-seen = false
+seen = true
 +++
 
 [Version 0.46](https://github.com/zellij-org/zellij/releases/tag/v0.46.0) of the [Zellij](https://zellij.dev/) terminal workspace has been released.

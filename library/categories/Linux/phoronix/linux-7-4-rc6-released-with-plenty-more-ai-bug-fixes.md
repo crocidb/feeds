@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-rc6"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-07T10:57:56.266810052Z"
-seen = false
+seen = true
 +++
 
 While the Linux 7.4 kernel cycle should be slowing down with the "-rc6" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds' food-coma plans for the holidays...

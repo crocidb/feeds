@@ -6,7 +6,7 @@ url = "https://nullpt.rs/amc-graphql-introspection"
 author = "nullpt.rs • blog"
 text = ""
 lastupdated = "2026-12-06T21:58:19.499279049Z"
-seen = false
+seen = true
 +++
 
 How an open GraphQL schema and zero bot checks at cart time let me (theoretically) race everyone else for the best IMAX 70mm seats to The Odyssey at AMC Lincoln Square.

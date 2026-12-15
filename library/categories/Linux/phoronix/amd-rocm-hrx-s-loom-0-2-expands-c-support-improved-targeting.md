@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/HRX-Loom-0.2"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-19T14:05:14.538578324Z"
-seen = false
+seen = true
 +++
 
 AMD ROCm's HRX Loom as the compiler, runtime, and serving infrastructure for supporting AI agent workflows is out today with a new version...

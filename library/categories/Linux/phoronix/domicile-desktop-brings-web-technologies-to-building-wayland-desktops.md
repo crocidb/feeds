@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Domicile-Desktop-Wayland"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-05T13:08:21.030796863Z"
-seen = false
+seen = true
 +++
 
 Domicile is a new Wayland compositor that leverages Chromium for allowing custom Linux desktops to be built using HTML, CSS, and JavaScript/TypeScript...

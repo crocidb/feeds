@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linus-Kills-Get-Put-User-Linux"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-22T13:34:56.162303485Z"
-seen = false
+seen = true
 +++
 
 Linus Torvalds continues with his recent uptick in kernel patches himself, assisted in part by AI with Claude Code. Merged today was removing the historical and unsafe \_\_get\_user() and \_\_put\_user() kernel functions...

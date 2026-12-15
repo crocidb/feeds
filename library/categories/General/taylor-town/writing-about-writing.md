@@ -6,7 +6,7 @@ url = "https://writingclub.world/writing-about-writing/taylor-troesh"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-09-08T09:44:06.764817135Z"
-seen = false
+seen = true
 +++
 
 >

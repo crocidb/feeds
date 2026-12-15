@@ -6,7 +6,7 @@ url = "https://taylor.town/telecasts-000"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-05-20T09:23:01.474036286Z"
-seen = false
+seen = true
 +++
 
 **tl;dr:** Try out [telecast.company](https://telecast.company); share your complaints/gripes [on GitHub](https://github.com/surprisetalk/telecast).

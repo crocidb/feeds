@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Godot-4.8-Released"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-13T17:22:35.911376732Z"
-seen = false
+seen = true
 +++
 
 Godot 4.8 is out today and continues evolving this leading open-source, cross-platform game engine...

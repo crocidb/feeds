@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Intel-ANV-AV1-Bitrate-Control"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-11T16:05:18.618105206Z"
-seen = false
+seen = true
 +++
 
 Hyunjun Ko of Igalia continues working on enhancing the Vulkan Video support in the Mesa ANV driver for better open-source video acceleration support...

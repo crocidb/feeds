@@ -6,7 +6,7 @@ url = "https://passo.uno/letter-to-a-junior-tech-writer/"
 author = "passo.uno"
 text = ""
 lastupdated = "2026-12-01T09:04:09.258764926Z"
-seen = false
+seen = true
 +++
 
 Dear Junior,

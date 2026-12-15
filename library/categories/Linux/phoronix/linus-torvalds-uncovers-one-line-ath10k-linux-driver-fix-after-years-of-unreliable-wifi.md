@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.395270708Z"
-seen = false
+seen = true
 +++
 
 For the first time in years, one of Linus Torvalds' laptops has long-term reliability for its WiFi after he uncovered a one-line change to the Ath10k wireless driver. That fix is now merged for the Linux 7.4 kernel and potentially benefiting other wireless adapters too on this Qualcomm Atheros QCA988x / 802.11ac driver...

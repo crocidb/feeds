@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMD-ROCm-10.2"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-19T14:05:14.514679381Z"
-seen = false
+seen = true
 +++
 
 AMD ROCm 10.2 is out today as the newest six-week feature release to this open-source AMD Radeon/Instinct GPU compute stack...

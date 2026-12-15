@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-Faster-FAT32"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-29T10:48:58.013311536Z"
-seen = false
+seen = true
 +++
 
 A change merged for Linux 7.4 is showing some mighty big speed-ups for the FAT32 file-system...

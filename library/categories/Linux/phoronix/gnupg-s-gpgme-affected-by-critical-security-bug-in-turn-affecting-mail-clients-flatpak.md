@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/GnuPG-GPGME-Critical"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-23T10:53:41.219367913Z"
-seen = false
+seen = true
 +++
 
 Werner Koch announced a late Friday afternoon "critical security bug" affecting GnuPG's GPGME library - GnuPG Made Easy. Unfortunately this in turn affects GPGME users like most email clients, most XMPP clients, Flatpak, Samba, and other software...

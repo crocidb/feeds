@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1107147/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-19T14:05:14.594091429Z"
-seen = false
+seen = true
 +++
 
 Inside this week's LWN.net Weekly Edition:

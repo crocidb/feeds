@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1102024/"
 author = "corbet"
 text = ""
 lastupdated = "2026-10-22T13:34:56.311203450Z"
-seen = false
+seen = true
 +++
 
 The Collabora blog [provides an update on Tyr](https://www.collabora.com/news-and-blog/blog/2026/10/21/upstreaming-tyr-rust-drm-and-the-linux-kernel/), a driver for Arm Mali GPUs.

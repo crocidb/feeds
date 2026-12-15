@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/LXQt-2.5-Released"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-05T13:08:21.014748631Z"
-seen = false
+seen = true
 +++
 
 LXQt 2.5 released today as the newest feature update to this lightweight, Qt6-based desktop environment...

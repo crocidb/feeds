@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Dozens-Critical-Linux-Patches"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.390320979Z"
-seen = false
+seen = true
 +++
 
 It looks like it's going to be another busy week in the Linux kernel development space with the seemingly never-ending flow of security bugs discovered via AI/LLMs...

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMD-AI-Engine-Linux-Driver"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-19T14:05:14.510866072Z"
-seen = false
+seen = true
 +++
 
 Separate from the existing AMDXDNA accelerator driver in the Linux kernel for Ryzen AI NPUs, on Wednesday AMD posted patches for the new AMD AI Engine "AIE" accelerator driver...

@@ -6,7 +6,7 @@ url = "https://taylor.town/town-hall-0029"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-06-29T12:19:26.090630735Z"
-seen = false
+seen = true
 +++
 
 ![if nobody is coming to save you, that probably means nobody is coming to stop you either](https://taylor.town/help-you-stop-you.jpeg)

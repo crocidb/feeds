@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1112290/"
 author = "corbet"
 text = ""
 lastupdated = "2026-12-09T14:47:30.550517544Z"
-seen = false
+seen = true
 +++
 
 LWN [looked at the Bluefin distribution](https://lwn.net/Articles/954059/) three years ago; since then, the project has decided to drop the Fedora base and build its distribution from scratch. The result has now been [released in beta form](https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/):

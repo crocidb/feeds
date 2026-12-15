@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMD-HIPRT-3.2"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-21T11:46:09.444125962Z"
-seen = false
+seen = true
 +++
 
 AMD HIPRT 3.2 released today as the first update to this HIP ray-tracing library since the beginning of 2026...

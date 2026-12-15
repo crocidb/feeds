@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Intel-GPU-270-Open-Performance"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-19T14:05:14.542295083Z"
-seen = false
+seen = true
 +++
 
 For Supercomputing 2026 week, Intel published a blog post talking up their Intel GPU D Series "Crescent Island" hardware based on Xe3P...

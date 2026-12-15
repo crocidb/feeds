@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1103212/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-27T22:33:08.839025212Z"
-seen = false
+seen = true
 +++
 
 Peter Robinson has written a [blog post](https://nullr0ute.com/2026/10/raspberry-pi-5-on-fedora/) about the current state of Fedora support for Raspberry Pi 5 devices. According to Robinson, the upcoming Fedora 45 release will work—with caveats—on all variants of the Raspberry Pi Model 5B; the Compute Module 5 and Pi 500+ are still works in progress.

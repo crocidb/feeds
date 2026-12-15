@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-75-More-ASUS-ASRock-HWMON"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-19T14:05:14.509562815Z"
-seen = false
+seen = true
 +++
 
 A number of patches were recently queued into the Linux hardware monitoring subsystem's "hwmon-next" Git branch of expanded ASUS and ASRock motherboard support for the upcoming Linux 7.5 kernel...

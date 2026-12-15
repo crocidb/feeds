@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/KDE-Plasma-6.9-End-November"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-01T09:04:09.574404743Z"
-seen = false
+seen = true
 +++
 
 Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...

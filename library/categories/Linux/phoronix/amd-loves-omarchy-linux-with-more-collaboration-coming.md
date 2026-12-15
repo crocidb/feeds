@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMD-Loves-Omarchy"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-05T13:08:21.027154378Z"
-seen = false
+seen = true
 +++
 
 In addition to organizations like Alibaba, SpaceXSI, DigitalOcean, Meta SuperIntelligence Labs, and others contributing millions of dollars toward the development of the Omarchy Linux distribution, it turns out AMD also has a thing for this Linux distribution built around the Hyprland compositor...

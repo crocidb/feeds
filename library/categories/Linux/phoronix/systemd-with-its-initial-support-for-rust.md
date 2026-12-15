@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/systemd-Loves-Rust"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-05T13:08:21.024759609Z"
-seen = false
+seen = true
 +++
 
 Systemd recently merged support for Rust programs. This initial systemd Rust support is limited to leaf components / individual binaries while eventually they hope to be able to support Rust within root components of systemd. More details on this initiative were shared this week...

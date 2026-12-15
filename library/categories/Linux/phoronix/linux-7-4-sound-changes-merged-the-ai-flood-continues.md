@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-Sound"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-27T22:33:08.693792077Z"
-seen = false
+seen = true
 +++
 
 Linux sound subsystem maintainer Takashi Iwai of SUSE began the Linux 7.4 sound pull request by noting that "the AI flood continues" with there continuing to be a lot of new patches coming as a result of AI/LLM agents devising patches as well as uncovering new kernel bugs...

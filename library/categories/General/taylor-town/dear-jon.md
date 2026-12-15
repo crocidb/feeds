@@ -6,7 +6,7 @@ url = "https://taylor.town/dear-jon"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-07-09T12:05:19.890873555Z"
-seen = false
+seen = true
 +++
 
 I like reading letters for particular persons.

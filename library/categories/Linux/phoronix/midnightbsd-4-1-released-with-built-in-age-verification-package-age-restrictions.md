@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/MidnightBSD-4.1"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-13T17:22:35.891061939Z"
-seen = false
+seen = true
 +++
 
 MidnightBSD 4.1 released today as the latest feature update to this desktop-focused BSD distribution...

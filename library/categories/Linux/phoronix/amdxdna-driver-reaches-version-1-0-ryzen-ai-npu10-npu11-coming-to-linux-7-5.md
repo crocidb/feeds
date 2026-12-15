@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMDXDNA-1.0-Linux-Driver"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-23T10:53:41.225581947Z"
-seen = false
+seen = true
 +++
 
 With the upcoming Linux 7.5 kernel, the AMDXDNA accelerator driver for supporting the Ryzen AI NPUs is declaring version 1.0...

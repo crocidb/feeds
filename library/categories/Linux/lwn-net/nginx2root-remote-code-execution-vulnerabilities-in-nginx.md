@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1108362/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-19T14:05:14.595452865Z"
-seen = false
+seen = true
 +++
 
 Xint is [reporting](https://xint.io/blog/nginx2root-remote-code-execution) that it has discovered a collection of [five critical vulnerabilities](https://xint.io/blog/nginx2root-remote-code-execution#5-technical-analysis-of-the-nginx-vulnerabilities-16) in the [NGINX](https://nginx.org/) web server. The worst flaw, it says, would [allow an unauthenticated attacker to execute commands on an affected nginx server with HTTP/2 enabled](https://xint.io/blog/nginx2root-remote-code-execution#what-an-attacker-can-do-2). The company also reports a local-privilege escalation (LPE) [kernel vulnerability](https://xint.io/blog/nginx2root-remote-code-execution#6-analysis-of-the-linux-kernel-lpe-vulnerability-22), which was introduced in the 4.15 kernel, in the [Stream Control Transmission Protocol (SCTP)](https://docs.kernel.org/networking/sctp.html) subsystem. If chained with the NGINX vulnerability, it would allow an attacker to gain root privileges on the host. A kernel patch for this is not yet available.

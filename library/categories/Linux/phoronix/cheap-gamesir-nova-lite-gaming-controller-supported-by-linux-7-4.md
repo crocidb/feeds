@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-Input"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-27T22:33:08.695065762Z"
-seen = false
+seen = true
 +++
 
 Following all the HID driver updates/additions in Linux 7.4, the input subsystem changes were merged this weekend for this new kernel version...

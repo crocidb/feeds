@@ -6,7 +6,7 @@ url = "https://passo.uno/conventions/"
 author = "passo.uno"
 text = ""
 lastupdated = "2026-10-29T10:48:58.164224703Z"
-seen = false
+seen = true
 +++
 
 Printed manuals used to open with a page that explained their own typography, so that readers knew what a hand in the margin or a bold word meant before they ran into one. This site borrows the look of those manuals, so it borrows that page too.

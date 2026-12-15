@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1104847/"
 author = "corbet"
 text = ""
 lastupdated = "2026-11-02T23:27:02.312250748Z"
-seen = false
+seen = true
 +++
 
 The Google Threat Intelligence blog [describes, in great detail](https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/), the XCPE botnet, which has just been taken down.

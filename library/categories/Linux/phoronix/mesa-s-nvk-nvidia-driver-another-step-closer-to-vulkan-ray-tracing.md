@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Mesa-NVK-TTU-Instructions"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-24T14:06:58.237163803Z"
-seen = false
+seen = true
 +++
 
 Mesa's NVK open-source NVIDIA Vulkan driver is one step closer toward eventually supporting Vulkan ray-tracing...

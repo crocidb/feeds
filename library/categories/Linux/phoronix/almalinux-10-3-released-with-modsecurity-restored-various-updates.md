@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AlmaLinux-10.3-Released"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-19T14:05:14.539829120Z"
-seen = false
+seen = true
 +++
 
 Following the recent Red Hat Enterprise Linux 10.3 release, AlmaLinux 10.3 is now available in production along with AlmaLinux 9.9...

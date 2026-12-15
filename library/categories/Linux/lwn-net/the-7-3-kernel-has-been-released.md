@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1101143/"
 author = "corbet"
 text = ""
 lastupdated = "2026-10-21T11:46:09.768583586Z"
-seen = false
+seen = true
 +++
 
 Linus Torvalds has [released](https://lwn.net/Articles/1101170/) the 7.3 kernel, as expected.

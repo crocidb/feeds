@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1102014/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-22T13:34:56.316374637Z"
-seen = false
+seen = true
 +++
 
 The PHP project has [published](https://www.php.net/archive/2026.php#2026-10-21-5) PHP versions [8.5.12](https://www.php.net/archive/2026.php#2026-10-21-4), [8.4.27](https://www.php.net/archive/2026.php#2026-10-21-3), [8.3.36](https://www.php.net/archive/2026.php#2026-10-21-2) and [8.2.35](https://www.php.net/archive/2026.php#2026-10-21-1) to address two critical vulnerabilities that could allow unauthenticated remote code execution.

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/KDE-Kwi-Terminal-Emulator"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.630527543Z"
-seen = false
+seen = true
 +++
 
 A new KDE terminal emulator is in development as a modern alternative to Konsole. Kwi is this new terminal app being built atop the Ghostty library...

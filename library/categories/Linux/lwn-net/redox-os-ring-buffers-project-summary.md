@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1103359/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-29T10:48:58.484435992Z"
-seen = false
+seen = true
 +++
 
 The [Redox OS](https://redox-os.org/) project, which is a Unix-like microkernel-based operating system written in Rust, has published a [report](https://www.redox-os.org/news/nlnet-rb-summary/) on the work that it has done in the last year to [implement io\_uring-like I/O](https://nlnet.nl/project/RedoxOS-ringbuffer/).

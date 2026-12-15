@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/openSUSE-Leap-16.1"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-05T13:08:21.039555675Z"
-seen = false
+seen = true
 +++
 
 The openSUSE Leap 16.1 Linux distribution is out today and built from the same sources as SUSE Linux Enterprise Server 16.1...

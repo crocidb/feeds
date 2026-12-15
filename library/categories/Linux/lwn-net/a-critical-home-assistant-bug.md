@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1113166/"
 author = "corbet"
 text = ""
 lastupdated = "2026-12-13T17:22:36.143267603Z"
-seen = false
+seen = true
 +++
 
 [Home Assistant 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/) has been released with a fix for [a bug in the orjson module](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) that could allow a remote attacker to bypass authentication and access a system. Remote access through Nabu Casa has been disabled for all unpatched systems, but can be re-enabled temporarily if needed.

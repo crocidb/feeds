@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1102270/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-22T13:34:56.288294249Z"
-seen = false
+seen = true
 +++
 
 [Version 2.8.0](https://keepassxc.org/blog/2026-10-21-2.8.0-released/) of the [KeePassXC](https://keepassxc.org/) password-management application has been released.

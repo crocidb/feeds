@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.5-Intel-Xeon-P2PDMA"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-25T14:41:59.604216992Z"
-seen = false
+seen = true
 +++
 
 For those making use of VMware virtualization or other scenarios, the upcoming Linux 7.5 kernel will see that peer-to-peer DMA "P2PDMA" is properly enabled for modern Intel Xeon servers. This follows a similar change already in place for AMD Zen-based platforms to ensure P2PDMA usage is properly whitelisted...

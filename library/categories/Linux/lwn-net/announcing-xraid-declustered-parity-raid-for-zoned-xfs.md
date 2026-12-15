@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1107473/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-19T14:05:14.613259015Z"
-seen = false
+seen = true
 +++
 
 Christoph Hellwig has [announced](https://lwn.net/ml/all/20261113112913.GA31748@lst.de/) the initial public release of XRAID—declustered parity RAID that is integrated into XFS.

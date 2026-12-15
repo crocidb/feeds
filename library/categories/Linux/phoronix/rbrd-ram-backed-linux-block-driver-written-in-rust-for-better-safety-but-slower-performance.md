@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/RBRD-Rust-Linux-RAM-Driver"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-19T14:05:14.526428338Z"
-seen = false
+seen = true
 +++
 
 Linux kernel patches were posted tonight for introducing RBRD, the RAM-backed block driver written in the Rust programming language...

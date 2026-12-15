@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1107606/"
 author = "corbet"
 text = ""
 lastupdated = "2026-11-19T14:05:14.610525873Z"
-seen = false
+seen = true
 +++
 
 The [7.4-rc3](https://lwn.net/Articles/1107605/) kernel prepatch is out for testing. Linus declared: "

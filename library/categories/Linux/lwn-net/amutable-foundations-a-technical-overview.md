@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1105934/"
 author = "corbet"
 text = ""
 lastupdated = "2026-11-07T14:31:42.355639149Z"
-seen = false
+seen = true
 +++
 
 Lennart Poettering, Michael Vogt, and Joaquim Rocha have put together [a detailed overview](https://amutable.com/blog/amutable-foundations-technical-overview) of what the Amutable Operating System (AOS) and associated infrastructure will look like.

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-Kbuild"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-22T13:34:56.160365265Z"
-seen = false
+seen = true
 +++
 
 There are notable patches by Arm engineer Lorenzo Stoakes that have begun landing in Linux 7.4 for speeding up the Linux kernel build process. This work can provide some significant reductions in the Linux kernel build time...

@@ -6,7 +6,7 @@ url = "https://taylor.town/gta23"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-06-29T12:19:26.097995527Z"
-seen = false
+seen = true
 +++
 
 Retro games guide you through nonlinear narratives via carefully-crafted constraints. To play Death Stranding 8 is to live in a Kojima-directed auteur film for 120+ hours.

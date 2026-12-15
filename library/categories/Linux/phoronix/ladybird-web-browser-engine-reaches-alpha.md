@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Ladybird-Browser-Alpha"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-24T14:06:58.241167376Z"
-seen = false
+seen = true
 +++
 
 The Ladybird open-source desktop web browser built from scratch with its own independent web engine has now entered its alpha phase...

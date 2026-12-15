@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.399188323Z"
-seen = false
+seen = true
 +++
 
 A small set of patches to the Linux MD RAID6 code is set o provide some modest performance boosts for Linux x86\_64 RAID6 setups thanks to reworking some of the hand-written Assembly code...

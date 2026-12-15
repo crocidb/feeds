@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Haiku-OS-October-2026"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-11T16:05:18.588033771Z"
-seen = false
+seen = true
 +++
 
 The BeOS-inspired Haiku open-source operating system project has seen new work on drivers and other improvements during the course of October...

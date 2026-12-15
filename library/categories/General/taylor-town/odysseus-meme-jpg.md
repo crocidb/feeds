@@ -6,7 +6,7 @@ url = "https://taylor.town/odysseus"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-09-01T19:33:14.204025689Z"
-seen = false
+seen = true
 +++
 
 ![](https://taylor.town/odysseus.jpg)

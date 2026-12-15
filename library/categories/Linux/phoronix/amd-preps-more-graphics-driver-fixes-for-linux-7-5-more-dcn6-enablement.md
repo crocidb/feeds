@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMDGPU-More-DCN6-Linux-7.5"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-23T10:53:41.197031495Z"
-seen = false
+seen = true
 +++
 
 This week AMD sent out their latest batch of AMDGPU kernel graphics driver and AMDKFD kernel compute driver updates of work slated to land with the upcoming Linux 7.5 merge window...

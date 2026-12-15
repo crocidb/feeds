@@ -6,7 +6,7 @@ url = "https://taylor.town/pumpkin"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-06-29T12:19:26.099304527Z"
-seen = false
+seen = true
 +++
 
 You cannot grow a pumpkin.

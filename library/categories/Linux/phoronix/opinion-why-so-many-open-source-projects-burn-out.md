@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Open-Source-Burn-Out"
 author = "Artem S. Tashkinov"
 text = ""
 lastupdated = "2026-12-06T21:58:19.516424517Z"
-seen = false
+seen = true
 +++
 
 The following is a Phoronix reader provided guest opinion piece on the topic of open-source burn-out increasingly facing community/personal open-source software projects...

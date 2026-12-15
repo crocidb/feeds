@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/openSUSE-Tumbleweed-Goes-Agama"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-11T16:05:18.603051078Z"
-seen = false
+seen = true
 +++
 
 With openSUSE Leap making use of the modern Agama installer developed by SUSE engineers, the rolling-release openSUSE Tumbleweed is now preparing to make the same transitioning in replacing the YaST Installer...

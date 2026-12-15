@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1104654/"
 author = "corbet"
 text = ""
 lastupdated = "2026-11-02T23:27:02.317338666Z"
-seen = false
+seen = true
 +++
 
 The [7.4-rc1](https://lwn.net/Articles/1104653/) kernel prepatch is out, and the merge window is closed for this development cycle.

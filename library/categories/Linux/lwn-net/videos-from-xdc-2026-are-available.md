@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1105913/"
 author = "jake"
 text = ""
 lastupdated = "2026-11-07T14:31:42.360278949Z"
-seen = false
+seen = true
 +++
 
 Videos from the [2026 X.Org Developers Conference](https://indico.freedesktop.org/event/12/) (XDC) are now [available on YouTube](https://www.youtube.com/@XOrgFoundation/videos). XDC was held in Toronto, Ontario, Canada September 28-30.

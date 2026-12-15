@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1101643/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-21T11:46:09.758532311Z"
-seen = false
+seen = true
 +++
 
 Mozilla has [announced](https://blog.mozilla.org/security/2026/10/20/protecting-firefox-users-following-the-compromise-of-emudhra-intermediate-certificates/) that it has received a [report](https://groups.google.com/a/mozilla.org/g/dev-security-policy/c/0R3XLJL6FuE/m/0XofdebrAAAJ) that private keys associated with eight [eMudhra](https://emudhra.com/en-us/) intermediate certificates have been compromised:

@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1104210/"
 author = "corbet"
 text = ""
 lastupdated = "2026-11-02T23:27:02.323721410Z"
-seen = false
+seen = true
 +++
 
 PostgreSQL developer Robert Haas [writes about the struggles](https://rhaas.blogspot.com/2026/10/postgres-19-is-late-and-its-ais-fault.html) the project has encountered in putting together its next release.

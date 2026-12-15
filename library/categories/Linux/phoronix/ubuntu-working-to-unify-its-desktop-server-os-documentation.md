@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Ubuntu-Unifying-Documentation"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-06T21:58:19.537644049Z"
-seen = false
+seen = true
 +++
 
 Technical authors at Canonical have been experimenting with unifying the Ubuntu Desktop and Ubuntu Server documentation as a single resource for users...

@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1110329/"
 author = "jzb"
 text = ""
 lastupdated = "2026-12-01T09:04:11.013956367Z"
-seen = false
+seen = true
 +++
 
 The openSUSE Project has [announced the results](https://news.opensuse.org/2026/11/27/opensuse-board-election-2026-results/) of its recent board election. There were five candidates for three open seats; the winners are Ihno Krumreich, Jeff Mahoney, and Martin Pluskal. 548 members of the openSUSE Project were eligible to vote, and a total of 268 voted for a turnout of 48.9%.

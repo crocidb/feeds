@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/OpenShot-4.1-Released"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.641061439Z"
-seen = false
+seen = true
 +++
 
 OpenShot is closing out the month of October by releasing OpenShot 4.1 as the latest major feature release for this useful open-source video editing solution...

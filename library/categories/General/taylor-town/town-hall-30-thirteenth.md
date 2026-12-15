@@ -6,7 +6,7 @@ url = "https://taylor.town/town-hall-0030"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-11-19T14:05:14.633230939Z"
-seen = false
+seen = true
 +++
 
 <iframe width="560" height="315" src="https://api.riverside.fm/embeddable-components/embedded-assets/public/F1hl9wm-GK8b" title="Friday the Thirteenth" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen=""></iframe>

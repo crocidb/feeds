@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1102060/"
 author = "corbet"
 text = ""
 lastupdated = "2026-10-22T13:34:56.301472463Z"
-seen = false
+seen = true
 +++
 
 The PHP Foundation has put out [a blog entry](https://thephp.foundation/blog/2026/10/21/todays-php-security-release-and-how-were-strengthening-php-security/) explaining how the vulnerabilities disclosed today came about and why they took so long to fix.

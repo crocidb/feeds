@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1106300/"
 author = "jake"
 text = ""
 lastupdated = "2026-11-11T16:05:19.263366007Z"
-seen = false
+seen = true
 +++
 
 Linus Torvalds has released the [7.4-rc2 prepatch](https://lwn.net/Articles/1106299/) and it will come as no surprise that it is a large one ("

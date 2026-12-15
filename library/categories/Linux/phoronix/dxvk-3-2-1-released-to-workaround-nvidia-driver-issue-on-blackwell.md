@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/DXVK-3.2.1"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.381659616Z"
-seen = false
+seen = true
 +++
 
 Following the recent DXVK 3.2 release, DXVK 3.2.1 is out today with several notable fixes...

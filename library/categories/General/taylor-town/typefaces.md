@@ -6,7 +6,7 @@ url = "https://taylor.town/type"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-07-16T14:36:51.091007696Z"
-seen = false
+seen = true
 +++
 
 [![](https://taylor.town/type-kepler.png)](https://fonts.adobe.com/fonts/kepler) [![](https://taylor.town/type-untitled.png)](https://klim.co.nz/collections/untitled/)

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Debian-13.8-Released"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-23T10:53:41.214204304Z"
-seen = false
+seen = true
 +++
 
 Debian 13.8 is out today as the newest ISO refresh for Debian 13 "Trixie" with 150 security updates noted along with many bug fixes...

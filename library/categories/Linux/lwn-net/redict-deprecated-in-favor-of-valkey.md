@@ -6,10 +6,10 @@ url = "https://lwn.net/Articles/1108155/"
 author = "daroc"
 text = ""
 lastupdated = "2026-11-19T14:05:14.599563574Z"
-seen = false
+seen = true
 +++
 
- Drew DeVault has [announced](https://redict.io/posts/2026-11-17-redict-deprecated/) that [Redict](https://redict.io), a fork of [Redis](https://redis.io/) that was created in response to [Redis's 2024 license change](https://lwn.net/Articles/966631/), has been deprecated. He recommends switching to [Valkey](https://valkey.io/), the permissively licensed Redis fork supported by the Linux Foundation. The two projects are mutually compatible, so switching should be as simple as changing which package is installed and renaming the configuration file.
+Drew DeVault has [announced](https://redict.io/posts/2026-11-17-redict-deprecated/) that [Redict](https://redict.io), a fork of [Redis](https://redis.io/) that was created in response to [Redis's 2024 license change](https://lwn.net/Articles/966631/), has been deprecated. He recommends switching to [Valkey](https://valkey.io/), the permissively licensed Redis fork supported by the Linux Foundation. The two projects are mutually compatible, so switching should be as simple as changing which package is installed and renaming the configuration file.
 
 >
 >

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/System76-Thelio-Prime-Mini-PC"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-29T10:48:58.029956385Z"
-seen = false
+seen = true
 +++
 
 System76 began teasing today the new Thelio Prime Desktop as an AMD-powered Linux mini PC that will begin shipping in November...

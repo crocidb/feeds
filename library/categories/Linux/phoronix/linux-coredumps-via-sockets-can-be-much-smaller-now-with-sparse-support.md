@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-Coredump-Sockets-Sparse"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-21T11:46:09.453934387Z"
-seen = false
+seen = true
 +++
 
 Added to the Linux kernel last year was Coredump support via Unix domain sockets as an alternative to the pipe-based Coredumps. With code now merged for Linux 7.4, the core dumps via sockets has the potential of being much smaller thanks to sparse support. In extreme cases they can be 1% of the size without sparse support...

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-x86-Platform-Driver"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.659319021Z"
-seen = false
+seen = true
 +++
 
 The x86 platform driver changes were merged this week to the Linux 7.4 kernel ahead of the merge window closing this weekend...

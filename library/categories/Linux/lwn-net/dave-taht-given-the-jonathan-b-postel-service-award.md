@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1109691/"
 author = "corbet"
 text = ""
 lastupdated = "2026-12-01T09:04:11.019461564Z"
-seen = false
+seen = true
 +++
 
 The Internet Society has [announced](https://www.internetsociety.org/blog/2026/11/postel-awardee-dave-taht-made-every-millisecond-count/) that the Jonathan B. Postel Service Award has been awarded to Dave Täht for his many efforts to improve the Internet.

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Git-2.98-rc0"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-01T09:04:09.545388163Z"
-seen = false
+seen = true
 +++
 
 Following the Git 2.56 release is now a new development release... Git 2.98-rc0! The march toward Git 3.0 is on...

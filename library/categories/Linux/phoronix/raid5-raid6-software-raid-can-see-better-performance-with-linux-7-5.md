@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.366333959Z"
-seen = false
+seen = true
 +++
 
 In addition to MD RAID6 improvements for Linux x86\_64 systems coming in Linux 7.5, this next kernel version is separately bringing a nice improvement too for software RAID5/RAID6 usage...

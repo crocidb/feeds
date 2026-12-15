@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.397692058Z"
-seen = false
+seen = true
 +++
 
 The LLVM compiler stack has changed its Intel Arrow Lake, Panther Lake, and Wildcat Lake targeted code to use the Lunar Lake scheduling model rather than the old Alder Lake model...

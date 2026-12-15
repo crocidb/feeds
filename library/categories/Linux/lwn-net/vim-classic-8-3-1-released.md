@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1108817/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-23T10:53:41.392544747Z"
-seen = false
+seen = true
 +++
 
 [Version 8.3.1](https://vim-classic.org/news/vim-8.3.1-released.html) of [Vim Classic](https://vim-classic.org/)—a long-term support fork of Vim maintained without LLM assistance—has been released.

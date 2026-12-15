@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1102973/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-27T22:33:08.844216689Z"
-seen = false
+seen = true
 +++
 
 Greg Kroah-Hartman has announced the release of the [7.2.13](https://lwn.net/Articles/1102974/) and [6.18.59](https://lwn.net/Articles/1102975/) stable kernels. Each contains a number of fixes throughout the tree. Users are advised to upgrade.

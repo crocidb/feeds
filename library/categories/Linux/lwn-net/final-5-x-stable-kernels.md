@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1110634/"
 author = "jzb"
 text = ""
 lastupdated = "2026-12-01T14:13:57.201106550Z"
-seen = false
+seen = true
 +++
 
 Greg Kroah-Hartman has announced the release of the [5.15.227](https://lwn.net/Articles/1110635/) and [5.10.276](https://lwn.net/Articles/1110636/) kernels. These are the last releases for the 5.15.x and 5.10.x series, they are now at their end of life. Users are advised to move to a newer kernel series.

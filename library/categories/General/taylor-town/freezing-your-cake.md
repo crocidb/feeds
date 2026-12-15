@@ -6,7 +6,7 @@ url = "https://taylor.town/20260518"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-05-20T09:23:01.472511257Z"
-seen = false
+seen = true
 +++
 
 ![](https://taylor.town/ice-core.jpeg.webp)

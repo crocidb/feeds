@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1108818/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-23T10:53:41.391220513Z"
-seen = false
+seen = true
 +++
 
 Kristof Beyls has [published a summary](https://discourse.llvm.org/t/wrapping-up-llvms-relicensing-effort/92906) to the LLVM discussion forum to announce that the project is declaring success and bringing its [relicensing effort](https://discourse.llvm.org/t/holiday-update-on-llvms-relicensing-effort/50649) to a close after eight years.

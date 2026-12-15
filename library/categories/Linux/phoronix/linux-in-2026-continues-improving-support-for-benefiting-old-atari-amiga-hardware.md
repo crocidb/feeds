@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-m68k"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-21T11:46:09.468532521Z"
-seen = false
+seen = true
 +++
 
 The Motorola 68000 "m68k" CPU support continues being maintained in the mainline Linux kernel and continuing to see new hardware support for these vintage systems from the likes of Commodore Amiga, Atari, and early Apple Macintosh models...

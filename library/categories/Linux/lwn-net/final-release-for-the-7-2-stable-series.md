@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1104629/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-02T23:27:02.318618271Z"
-seen = false
+seen = true
 +++
 
 Greg Kroah-Hartman has announced the release of the [7.2.15](https://lwn.net/Articles/1104628/) kernel, with a handful of updates.

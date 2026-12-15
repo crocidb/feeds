@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1105121/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-05T13:08:21.686230316Z"
-seen = false
+seen = true
 +++
 
 [Fedora Linux 45](https://fedoramagazine.org/announcing-fedora-linux-45/) has been released. This includes all editions: [Fedora Workstation](https://fedoraproject.org/workstation/), [Fedora KDE Plasma Desktop](https://fedoraproject.org/kde/), [Fedora Server](https://fedoraproject.org/server/), [Fedora Cloud](https://fedoraproject.org/cloud/), [Fedora CoreOS](https://fedoraproject.org/coreos/), and [Fedora IoT](https://fedoraproject.org/iot/), as well as the [Atomic Desktops](https://fedoraproject.org/atomic-desktops/) and [Spins](https://fedoraproject.org/spins/).

@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1102970/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-27T22:33:08.845546243Z"
-seen = false
+seen = true
 +++
 
 Christian Brauner has [announced](https://mastodon.social/@brauner/117494833311192688) that he has [merged support](https://github.com/systemd/systemd/pull/44324) for writing leaf components of systemd in Rust. Rust will be used only for new leaf components, existing code is not being ported to Rust and nothing that other components depend on is written in Rust.

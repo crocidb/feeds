@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1105902/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-07T14:31:42.367200430Z"
-seen = false
+seen = true
 +++
 
 Hot on the heels of the [previous two stable kernels](https://lwn.net/Articles/1105899/), Greg Kroah-Hartman has announced the release of the [7.3.3](https://lwn.net/Articles/1105903/), [6.18.62](https://lwn.net/Articles/1105904/), [6.12.116](https://lwn.net/Articles/1105905/), [6.6.162](https://lwn.net/Articles/1105906/), [6.1.192](https://lwn.net/Articles/1105907/), [5.15.225](https://lwn.net/Articles/1105908/), and [5.10.274](https://lwn.net/Articles/1105909/) stable kernels. Each one only contains fixes for three use-after-free vulnerabilities announced today by the Xen security team.

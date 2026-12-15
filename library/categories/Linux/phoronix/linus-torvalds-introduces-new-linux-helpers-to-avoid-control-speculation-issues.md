@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-ternary-nospec"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.373368440Z"
-seen = false
+seen = true
 +++
 
 After fixing a longstanding ath10k WiFi driver issue, Linus Torvalds this week turned to working on some new Linux core helpers for avoiding control speculation issues with Spectre V1 like scenarios...

@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1101687/"
 author = "corbet"
 text = ""
 lastupdated = "2026-10-21T11:46:09.754643222Z"
-seen = false
+seen = true
 +++
 
 The PHP security team has [let it be known](https://www.php.net/archive/2026.php#2026-10-20-1) that there is a high-stakes security update coming at 14:00 UTC on October 21. "

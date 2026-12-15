@@ -6,7 +6,7 @@ url = "https://taylor.town/kk-ai-2026"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-10-21T11:46:10.001569369Z"
-seen = false
+seen = true
 +++
 
 [Kevin Kelly](https://kk.org)'s [*The Inevitable*](https://en.wikipedia.org/wiki/The_Inevitable_(book)) articulates a handful of macro technological trends and follows them to their logical conclusions. It's an insightful read -- I highly recommend it.

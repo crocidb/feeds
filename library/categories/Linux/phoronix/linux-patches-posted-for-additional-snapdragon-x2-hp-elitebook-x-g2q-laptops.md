@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-HP-EliteBook-X-G2q"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-01T09:04:09.542351505Z"
-seen = false
+seen = true
 +++
 
 The latest Qualcomm Snapdragon X2 powered laptops seeing Linux Device Tree patches are for the multiple HP EliteBook X G2q variants...

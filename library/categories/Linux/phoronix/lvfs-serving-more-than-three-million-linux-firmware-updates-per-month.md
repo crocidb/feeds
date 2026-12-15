@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/LVFS-EOY2026"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.367548234Z"
-seen = false
+seen = true
 +++
 
 With the end of the calendar year fast approaching, Red Hat's Richard Hughes who leads the development of the Linux Vendor Firmware Service (LVFS) and Fwupd has provided some tidbits to recap the year...

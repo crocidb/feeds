@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-01T09:04:09.568470188Z"
-seen = false
+seen = true
 +++
 
 The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...

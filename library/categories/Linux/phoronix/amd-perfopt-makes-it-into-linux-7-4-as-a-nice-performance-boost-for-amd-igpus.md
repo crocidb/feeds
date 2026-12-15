@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-IOMMU"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.661805521Z"
-seen = false
+seen = true
 +++
 
 As anticipated, the AMD PerfOpt feature was picked up for the Linux 7.4 kernel. As shown already in multiple Phoronix benchmarks, AMD PerfOpt makes for a nice performance boost for AMD integrated graphics, especially for AI workloads...

@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1110588/"
 author = "jzb"
 text = ""
 lastupdated = "2026-12-01T09:04:11.008368270Z"
-seen = false
+seen = true
 +++
 
 Raspberry Pi has [announced](https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/) that it will be speeding up its release of installation images and making browser installation a post-installation option due the influx of LLM-discovered security vulnerabilities:

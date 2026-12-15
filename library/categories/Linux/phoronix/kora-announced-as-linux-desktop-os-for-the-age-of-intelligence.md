@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/KORA-OS"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-11T16:05:18.598003969Z"
-seen = false
+seen = true
 +++
 
 Backed by Samsung, Square Enix, and others, KORA Systems announced KORA OS today as a Linux distribution built for the age of "intelligent PCs"...

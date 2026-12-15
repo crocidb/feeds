@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-09T14:47:30.406429963Z"
-seen = false
+seen = true
 +++
 
 The Raspberry Pi 5, Raspberry Pi CM5, and Raspberry Pi 500/500+ devices now have preview-level support for Suspend To RAM...

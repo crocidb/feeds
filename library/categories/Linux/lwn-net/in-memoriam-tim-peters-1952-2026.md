@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1106901/"
 author = "corbet"
 text = ""
 lastupdated = "2026-11-12T00:42:49.739970161Z"
-seen = false
+seen = true
 +++
 
 Guido van Rossum [conveys the sad (and somewhat delayed) news](https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028) of the passing of Tim Peters.

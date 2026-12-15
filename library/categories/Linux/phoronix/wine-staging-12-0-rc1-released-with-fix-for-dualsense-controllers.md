@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Wine-Staging-12.0-RC1"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-06T21:58:19.519414415Z"
-seen = false
+seen = true
 +++
 
 Following yesterday's release of Wine 12.0-RC1, Wine-Staging 12.0-RC1 is now available for this experimental flavor of Wine that carries various extra experimental/testing patches...

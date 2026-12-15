@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-rc1"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.629306778Z"
-seen = false
+seen = true
 +++
 
 Even with Linus Torvalds having been on holiday, Linux 7.4-rc1 is out today on-schedule for capping off the Linux 7.4 merge window...

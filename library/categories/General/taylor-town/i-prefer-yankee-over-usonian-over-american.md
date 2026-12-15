@@ -6,7 +6,7 @@ url = "https://taylor.town/yankee"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-07-16T14:36:51.085688021Z"
-seen = false
+seen = true
 +++
 
 I was born in the USA. Many tongues call me "American": Italian (*americano*), French (*Américain*), German (*Amerikaner*), Dutch (*Amerikaan*), Afrikaans (*Amerikaner*), Japanese (*アメリカ人, amerika-jin*), Filipino (*Amerikano*), Hebrew (אמריקני), Arabic (أمريكي), Portuguese (*americano*), Russian (*американец*), and Hindi (*अमरीकी, Amreeki*).

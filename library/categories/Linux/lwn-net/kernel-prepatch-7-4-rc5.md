@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1110302/"
 author = "corbet"
 text = ""
 lastupdated = "2026-12-01T09:04:11.015271181Z"
-seen = false
+seen = true
 +++
 
 The [7.4-rc5](https://lwn.net/Articles/1110301/) kernel prepatch is out for testing.

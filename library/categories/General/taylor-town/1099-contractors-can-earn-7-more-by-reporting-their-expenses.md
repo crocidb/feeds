@@ -6,10 +6,10 @@ url = "https://taylor.town/expenses-000"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-06-10T21:35:39.910882039Z"
-seen = false
+seen = true
 +++
 
- img, main\>p:has(img) { max-width: 55ch; } @media (min-width: 550px) { main\>p:has(img) { margin-left: 4rem; } } .chart { max-width: 35rem; } .chart svg { width: 100%; height: auto; display: block; font: 13px sans-serif; } .chart .axis { fill: #718096; } .chart .grid { stroke: rgba(127, 127, 127, 0.18); stroke-width: 1; } .chart .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin-top: 0.5rem; font-size: 0.85rem; margin-left: 2.5rem; } .chart .legend span { display: inline-flex; align-items: center; gap: 0.4rem; } .chart .legend i { display: inline-block; width: 0.85rem; height: 0.85rem; border-radius: 2px; }
+img, main\>p:has(img) { max-width: 55ch; } @media (min-width: 550px) { main\>p:has(img) { margin-left: 4rem; } } .chart { max-width: 35rem; } .chart svg { width: 100%; height: auto; display: block; font: 13px sans-serif; } .chart .axis { fill: #718096; } .chart .grid { stroke: rgba(127, 127, 127, 0.18); stroke-width: 1; } .chart .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin-top: 0.5rem; font-size: 0.85rem; margin-left: 2.5rem; } .chart .legend span { display: inline-flex; align-items: center; gap: 0.4rem; } .chart .legend i { display: inline-block; width: 0.85rem; height: 0.85rem; border-radius: 2px; }
 
 **tl;dr:** *If you earn considerable 1099 income in the US, report your business expenses to the IRS.*
 

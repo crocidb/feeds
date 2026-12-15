@@ -6,10 +6,10 @@ url = "https://taylor.town/fear-4d"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-06-29T12:19:26.095866796Z"
-seen = false
+seen = true
 +++
 
- main table { font-variant-numeric: tabular-nums; border-collapse: collapse; } main table th, main table td { padding: 0.32rem 0.6rem; vertical-align: middle; }
+main table { font-variant-numeric: tabular-nums; border-collapse: collapse; } main table th, main table td { padding: 0.32rem 0.6rem; vertical-align: middle; }
 
 You want to face your fears, but they're hard to find.
 

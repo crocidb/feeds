@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1103426/"
 author = "corbet"
 text = ""
 lastupdated = "2026-10-29T10:48:58.481642443Z"
-seen = false
+seen = true
 +++
 
 The Linux Plumbers Conference blog has [a report](https://lpc.events/blog/current/index.php/2026/10/28/the-sched_exit-microconference/) from the sched\_ext microconference held in Prague.

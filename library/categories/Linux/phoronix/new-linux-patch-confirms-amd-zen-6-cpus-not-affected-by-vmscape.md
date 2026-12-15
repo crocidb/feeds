@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AMD-Zen-6-No-VMScape"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-06T21:58:19.543839393Z"
-seen = false
+seen = true
 +++
 
 A new patch floated to the Linux kernel mailing list confirms AMD Zen 6 processors are not affected by the VMScape virtualization security vulnerability and thus no mitigation necessary...

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/SUSE-Layoffs-10p-AI"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-05T13:08:21.043148280Z"
-seen = false
+seen = true
 +++
 
 Bavarian-based enterprise Linux distribution vendor SUSE is laying off 10% of its global workforce as a result of AI and automation...

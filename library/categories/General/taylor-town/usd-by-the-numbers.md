@@ -6,10 +6,10 @@ url = "https://taylor.town/money-supply"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-05-26T11:29:04.502337424Z"
-seen = false
+seen = true
 +++
 
- .money-supply { display: grid; grid-template-columns: 1.5rem 1.5rem 1.5rem 1.5rem 3rem 1fr; grid-template-rows: auto 2.0fr 0.12fr 0.22fr 0.05fr 3.0fr 0.4fr 3.4fr 5.3fr 4.0fr 1.0fr 1.0fr 2.0fr 1.0fr 0.14fr 2.5fr 3.5fr 0.9fr 0.25fr 1.5fr 1.5fr 0.5fr 2.3fr 3.0fr 1.5fr 0.75fr 0.40fr 0.25fr 0.2fr; gap: 2px; min-height: 50rem; font-size: 0.85rem; max-width: 100%; } .ms-m1 { background: #facc15; } .ms-m2 { background: #ea580c; } .ms-m3 { background: #15803d; } .ms-l { background: #1e3a8a; } .ms-amt { padding: 0.4rem 0.4rem; display: flex; align-items: center; justify-content: flex-end; font-variant-numeric: tabular-nums; } .ms-desc { padding: 0.4rem 0.6rem; display: flex; align-items: center; } .ms-head { font-weight: bold; text-align: center; padding: 0.25rem; background: none; } @media (max-width: 550px) { .money-supply { display: none; } } @media (min-width: 551px) { .money-supply + table { display: none; } }
+.money-supply { display: grid; grid-template-columns: 1.5rem 1.5rem 1.5rem 1.5rem 3rem 1fr; grid-template-rows: auto 2.0fr 0.12fr 0.22fr 0.05fr 3.0fr 0.4fr 3.4fr 5.3fr 4.0fr 1.0fr 1.0fr 2.0fr 1.0fr 0.14fr 2.5fr 3.5fr 0.9fr 0.25fr 1.5fr 1.5fr 0.5fr 2.3fr 3.0fr 1.5fr 0.75fr 0.40fr 0.25fr 0.2fr; gap: 2px; min-height: 50rem; font-size: 0.85rem; max-width: 100%; } .ms-m1 { background: #facc15; } .ms-m2 { background: #ea580c; } .ms-m3 { background: #15803d; } .ms-l { background: #1e3a8a; } .ms-amt { padding: 0.4rem 0.4rem; display: flex; align-items: center; justify-content: flex-end; font-variant-numeric: tabular-nums; } .ms-desc { padding: 0.4rem 0.6rem; display: flex; align-items: center; } .ms-head { font-weight: bold; text-align: center; padding: 0.25rem; background: none; } @media (max-width: 550px) { .money-supply { display: none; } } @media (min-width: 551px) { .money-supply + table { display: none; } }
 
 M1
 

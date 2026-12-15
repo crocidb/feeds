@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-Drops-Taint-Bind"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.645080161Z"
-seen = false
+seen = true
 +++
 
 A new feature merged last week for Linux 7.4 to help reduce AI/LLM generated noise from invalid/irrelevant testing configurations is now reverted due to a "crazy beast" in the VFIO subsystem...

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/KDE-Plasma-6.9-Cursor-Blinking"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-23T10:53:41.215507958Z"
-seen = false
+seen = true
 +++
 
 It has been another busy week in the KDE development space with more feature work and fixes piling up for the upcoming Plasma 6.9 desktop...

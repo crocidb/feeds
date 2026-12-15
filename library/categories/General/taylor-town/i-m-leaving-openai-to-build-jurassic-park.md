@@ -6,7 +6,7 @@ url = "https://taylor.town/leaving-openai"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-08-06T21:59:24.978904539Z"
-seen = false
+seen = true
 +++
 
 I'm so grateful for my time at OpenAI, where I led alignment safety for the [official ChatGPT basketball](https://openai.com/supply/product/chatgpt-basketball/). I gained so much valuable experience building Altman's armageddon engines, and I'm taking it to the next level with my new startup: Jurassic Park.

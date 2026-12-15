@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-Foundation-25p-AI-Slop"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-21T11:46:09.452675238Z"
-seen = false
+seen = true
 +++
 
 The Linux Foundation published a new study today around the impact of generative AI on open-source software development. One key takeaway is that \~25% of new open-source software pull requests amount to AI slop...

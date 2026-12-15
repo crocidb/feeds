@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1105936/"
 author = "corbet"
 text = ""
 lastupdated = "2026-11-07T14:31:42.351802535Z"
-seen = false
+seen = true
 +++
 
 The Asahi Linux developers have put out [a new report](https://asahilinux.org/2026/11/progress-report-7-3/) on their progress toward a Linux distribution for Apple devices.

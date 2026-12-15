@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/GhostBSD-26.2"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-29T10:48:58.053157808Z"
-seen = false
+seen = true
 +++
 
 GhostBSD 26.2 is out as the latest feature release of this FreeBSD-powered desktop operating system...

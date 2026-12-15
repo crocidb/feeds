@@ -6,7 +6,7 @@ url = "https://taylor.town/oppzones"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-07-06T19:13:29.766834139Z"
-seen = false
+seen = true
 +++
 
 **tl;dr**: Investors can dodge taxes by parking their capital gains in \~6,400 designated low-income census tracts.

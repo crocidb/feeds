@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Firefox-159-Released"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-27T22:33:08.672638187Z"
-seen = false
+seen = true
 +++
 
 Firefox 159 is out today as the latest bi-weekly feature release for Mozilla's web browser...

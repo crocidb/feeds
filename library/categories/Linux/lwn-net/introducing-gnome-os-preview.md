@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1101057/"
 author = "jzb"
 text = ""
 lastupdated = "2026-10-21T11:46:09.769994236Z"
-seen = false
+seen = true
 +++
 
 The [GNOME Project](https://gnome.org/) has provided [GNOME OS](https://os.gnome.org/) for some time; until now, the project only provided a "Nightly" edition that was built from the latest commits and was aimed solely at GNOME developers. Adrian Vovk has now [announced](https://blogs.gnome.org/adrianvovk/2026/10/16/gnome-os-preview/) the release of GNOME OS Preview, which is intended for a non-developer audience:

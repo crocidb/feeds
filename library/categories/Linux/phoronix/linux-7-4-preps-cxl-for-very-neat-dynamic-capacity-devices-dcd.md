@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-CXL"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-10-27T22:33:08.676289352Z"
-seen = false
+seen = true
 +++
 
 The Compute Express Link (CXL) subsystem changes were merged today for the Linux 7.4 kernel. The fun work this cycle is preparing to support Dynamic Capacity Devices...

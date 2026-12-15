@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1111669/"
 author = "corbet"
 text = ""
 lastupdated = "2026-12-07T10:57:56.461361964Z"
-seen = false
+seen = true
 +++
 
 The [7.4-rc6](https://lwn.net/Articles/1111668/) kernel prepatch is out for testing. Linus said that things are beginning to settle, and is encouraging maintainers to get their 7.5 pull requests ready early:

@@ -6,10 +6,10 @@ url = "https://lwn.net/Articles/1112900/"
 author = "daroc"
 text = ""
 lastupdated = "2026-12-13T17:22:36.144562315Z"
-seen = false
+seen = true
 +++
 
- The [ OpenWrt project](https://openwrt.org/) has [ announced](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html) that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like [Debian's long-term support service](https://www.freexian.com/lts/debian/) with actual funding.
+The [ OpenWrt project](https://openwrt.org/) has [ announced](https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html) that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like [Debian's long-term support service](https://www.freexian.com/lts/debian/) with actual funding.
 
 >
 >

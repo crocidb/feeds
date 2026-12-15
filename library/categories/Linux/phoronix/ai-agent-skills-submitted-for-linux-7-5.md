@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-13T17:22:35.907740881Z"
-seen = false
+seen = true
 +++
 
 The latest embrace of AI/LLMs for kernel development are ready to be introduced in Linux 7.5: AI agent skills...

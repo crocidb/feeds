@@ -6,7 +6,7 @@ url = "https://lwn.net/Articles/1108900/"
 author = "jzb"
 text = ""
 lastupdated = "2026-11-23T10:53:41.388338255Z"
-seen = false
+seen = true
 +++
 
 The [7.4-rc4](https://lwn.net/Articles/1108899/) kernel is out for testing. Linus said: "

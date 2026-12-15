@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-13T17:22:35.895050636Z"
-seen = false
+seen = true
 +++
 
 Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...

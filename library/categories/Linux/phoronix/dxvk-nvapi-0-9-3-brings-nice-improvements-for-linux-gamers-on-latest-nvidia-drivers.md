@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/DXVK-NVAPI-0.9.3"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.650634618Z"
-seen = false
+seen = true
 +++
 
 DXVK-NVAPI 0.9.3 is out this weekend as a new feature update to this NVIDIA NVAPI implementation used by Valve as part of Steam Play with Proton for nicely integrating NVIDIA technologies into various Windows games running on Linux...

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/KDE-Frameworks-6.33"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-12-13T17:22:35.901377876Z"
-seen = false
+seen = true
 +++
 
 KDE Frameworks 6.33 is out today as the newest monthly update to this KDE/Qt add-ons for applications...

@@ -6,7 +6,7 @@ url = "https://www.phoronix.com/news/Linux-7.4-Ceph"
 author = "Michael Larabel"
 text = ""
 lastupdated = "2026-11-02T23:27:00.647718721Z"
-seen = false
+seen = true
 +++
 
 The Ceph kernel client changes have been submitted for Linux 7.4 ahead of its merge window expected to wrap up on Sunday...

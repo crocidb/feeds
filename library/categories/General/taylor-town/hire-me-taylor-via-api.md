@@ -6,7 +6,7 @@ url = "https://taylor.town/looop-000"
 author = "Taylor Troesh"
 text = ""
 lastupdated = "2026-06-29T12:19:26.086360744Z"
-seen = false
+seen = true
 +++
 
 You can [literally hire me](https://looop.ai/hire/taylor) (Taylor) [via API](https://looop.ai/api):
