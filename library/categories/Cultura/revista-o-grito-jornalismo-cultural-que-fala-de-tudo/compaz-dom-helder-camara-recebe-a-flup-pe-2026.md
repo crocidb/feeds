@@ -6,7 +6,7 @@ url = "https://revistaogrito.com/compaz-dom-helder-camara-recebe-a-flup-pe-2026/
 author = "Equipe O Grito!"
 text = ""
 lastupdated = "2026-12-13T17:22:35.770147142Z"
-seen = false
+seen = true
 +++
 
 Está começando hoje no Compaz Dom Hélder Câmara, no bairro do Coque, a Festa Literária das Periferias de Pernambuco (FLUP PE 2026). O evento oferece programação gratuita de palestras e oficinas sobre escrita criativa, feminismo negro, ancestralidade, escrevivências, afrofuturismo e protagonismo negro na tecnologia, até este domingo, 13.

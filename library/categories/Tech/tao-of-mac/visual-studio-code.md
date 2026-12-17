@@ -1,0 +1,35 @@
++++
+title = "Visual Studio Code"
+description = "Visual Studio Code became my de facto default editor (well, other than vim back in 2016 (years before I joined Microsoft) simply "
+date = "2016-12-20T18:30:00Z"
+url = "https://taoofmac.com/space/apps/code?utm_content=atom"
+author = "Rui Carmo"
+text = ""
+lastupdated = "2026-12-16T13:08:52.666585422Z"
+seen = false
++++
+
+[Visual Studio Code](https://code.visualstudio.com?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com) became my *de facto* default editor (well, other than [`vim`](/space/cli/vim) back in 2016 (years before I joined [Microsoft](/space/com/microsoft)) simply because it was inhumanly *fast* for an Electron application and completely usable on Mac and Linux from day one.
+
+Throughout the years, its `Monaco` editor, support for every single programming language I wanted to use and explosive extension ecosystem just made it better and more “sticky”, and I use it daily on almost every single device I own (including the iPad, via [Blink](apps/blink)).
+
+[
+
+Resources
+----------
+
+](/space/apps/code#resources)
+
+|  Category  |                                                              Date                                                              |                                                                    Link                                                                     |                                                                                                                     Notes                                                                                                                     |
+|------------|--------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|Alternatives|                                                              2026                                                              |            [RSCode](https://github.com/rokartur/rscode?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)             |        Native Rust/GPUI reimplementation of VS Code for macOS, Linux and Windows, using the VS Code extension host on Bun and Open VSX; AI features, remote and telemetry are omitted. Apache-2.0 licensed; Linux builds are preview.         |
+|Data Science|                                                              2026                                                              |   [Vibe Analytics](https://github.com/davew-msft/vibe-analytics?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)    |                                                                             a self-service analytics demo for turning messy Excel files into interactive insights                                                                             |
+|    2025    |   [positron](https://github.com/posit-dev/positron?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)    |                                          a fork designed to be used as a one-stop data science IDE                                          |                                                                                                                                                                                                                                               |
+| Debugging  |                                                              2022                                                              |[debug-visualizer](https://github.com/hediet/vscode-debug-visualizer?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)|                                                                                                                                                                                                                                               |
+|Diagramming |                                                              2022                                                              |         [draw.io](https://github.com/hediet/vscode-drawio?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)          |                                                                                                                                                                                                                                               |
+| Notetaking |                                                              2024                                                              |             [Foam](https://github.com/foambubble/foam?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)              |                                                                                                   way better than Obsidian for my use case                                                                                                    |
+|    2023    |[VS Code Wiki](https://github.com/hannut91/vs-code-wiki?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)|                                                      mostly compatible with `vimwiki`                                                       |                                                                                                                                                                                                                                               |
+|    2022    |  [Markdown+Math](https://github.com/goessner/mdmath?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)   |                                                                                                                                             |                                                                                                                                                                                                                                               |
+|Productivity|                                                              2026                                                              |[Agent Kanban](https://github.com/appsoftwareltd/vscode-agent-kanban?utm_campaign=unsolicited_traffic&utm_medium=web&utm_source=taoofmac.com)|VS Code extension that wires a drag-and-drop Kanban board to GitHub Copilot Chat, storing each task as a markdown file with YAML metadata so you can plan/todo/implement with @kanban commands while keeping a version-controlled chat history.|
+
+*This page was updated on Dec 14<sup>th</sup> 2026.*

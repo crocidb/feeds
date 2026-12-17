@@ -1,0 +1,52 @@
++++
+title = "Fábio Leal leva sua pornochanchada triste ao Festival de Roterdã"
+description = "Um homem gay, melancólico, se encontra no meio de um apocalipse nuclear. Para sobreviver, precisará descobrir se será aceito no Vale dos Homossexuais, único refúgio seguro da terra. Essa é a premissa de O Vale, Uma Pornochanchada Triste, novo longa do recifense Fábio Leal, seleci"
+date = "2026-12-15T12:33:59Z"
+url = "https://revistaogrito.com/fabio-leal-leva-sua-pornochanchada-triste-ao-festival-de-roterda/"
+author = "Maria Rebouças"
+text = ""
+lastupdated = "2026-12-16T13:08:48.956696109Z"
+seen = true
++++
+
+Um homem gay, melancólico, se encontra no meio de um apocalipse nuclear. Para sobreviver, precisará descobrir se será aceito no Vale dos Homossexuais, único refúgio seguro da terra. Essa é a premissa de *O Vale, Uma Pornochanchada Triste*, novo longa do recifense **[Fábio Leal](https://revistaogrito.com/assunto/fabio-leal/)**, selecionado para a mostra Harbour do Festival Internacional de Cinema de Roterdã, na Holanda, onde terá sua estreia mundial. O filme é produzido por **Juliana Soares** e pelo próprio Leal, e tem como coprodutores **Julia Alves**, **Emilie Lesclaux** e **[Kleber Mendonça Filho](https://revistaogrito.com/assunto/kleber-mendonca-filho-2/)**.
+
+O Festival de Roterdã possui uma longa tradição de diversidade em suas escolhas narrativas, e alguns filmes pernambucanos já passaram pelas telas do evento e marcaram a trajetória do cinema regional, como *Baixio das Bestas* (**Cláudio Assis**) e *Azougue Nazaré*, de **Tiago Melo**. “A gente continua ocupando esses espaços e eu acho isso muito importante”, diz Fábio em entrevista à **Revista O Grito!**.
+
+Ele pondera, no entanto, que há muitos filmes pernambucanos maravilhosos que nunca passaram por um grande festival internacional e continuam sendo maravilhosos: “Festival é um lugar onde os curadores colocam um monte de filmes para dialogar. Então, o filme tem que fazer sentido com os outros filmes que estão lá dentro também. E às vezes isso é muito para se pedir de um filme, que não só ele se sustente sozinho, mas que ele dialogue com filmes que a gente nem sabe quais serão.”
+
+* **[Acesse nossa homepage de cinema](https://revistaogrito.com/cinema/)**
+* **[Descubra mais entrevistas da Revista O Grito!](https://revistaogrito.com/materias/entrevista/)**
+
+### **A pornochanchada** ###
+
+A escolha do gênero pornochanchada para a obra não foi casual. O diretor comenta que talvez seja o gênero que mais produziu filmes brasileiros. “E depois esse gênero foi praticamente trancado e falar esse nome, pornochanchada, virou sinônimo de algo depreciativo. Eu acho isso triste, careta, acho preconceituoso, moralista”, afirma ele. Entre os cineastas do período, ainda, cita nomes como Carlos Reichenbach e Jean Garrett.
+
+* **Leia mais: [“A pornochanchada é o legítimo gênero do cinema brasileiro, que o país renegou”, diz Fábio Leal, vencedor no Festival do Rio](https://revistaogrito.com/fabio-leal-o-faz-tudo-queer)**
+
+Apesar da admiração, considera importante olhar para os filmes desse período, como quase todos feitos há muito tempo, com um olhar crítico, entendendo o racismo e misoginia que não cabem mais no contexto atual. Mas o gênero também deu frutos inesperados, como *Os Homens que Eu Tive*, dirigido por **Teresa Trautman**, e que só existiu porque existia esse movimento na época.
+
+O que mais o atraiu na pornochanchada foi a estrutura, que sempre acontecia a partir de encontros. Se na chanchada dos anos 1950 os números musicais intercalavam a história, na pornochanchada eles davam lugar aos números sexuais. Leal quis trabalhar essa forma para observar o que cada encontro traz ao protagonista e como cada parceiro o transforma, “chacoalhando” um personagem à beira do fim do mundo.
+
+Até porque o sexo, em última instância, é encontro. E num momento em que vivemos uma onda de moralismos combinados à solidão, os encontros reais, orgânicos, são extremamente importantes. Leal opina que “as pessoas estão se encontrando cada vez menos, e a própria sexualidade delas, de muitas delas, tem se resumido a algo mediado por telas, em que a masturbação reina. Nada contra a masturbação, mas quando ela começa a impedir esses encontros de acontecerem, do inesperado acontecer, do contato com o outro, e o que ele reverbera na gente, começo a achar mesmo preocupante”.
+
+<img decoding="async" width="683" height="1024" data-attachment-id="197919" data-permalink="https://revistaogrito.com/fabio-leal-o-faz-tudo-queer/fabio-leal/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal-.webp" data-orig-size="1400,2100" data-comments-opened="0" data-image-title="fabio leal" data-image-description="" data-image-caption="<p>O diretor pernambucano Fábio Leal. (Divulgação)</p>
+" data-large-file="https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--683x1024.webp" loading="lazy" src="https://controle.revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--683x1024.webp" alt="fabio leal" class="wp-image-197919" srcset="https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--683x1024.webp 683w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--200x300.webp 200w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--67x100.webp 67w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--770x1155.webp 770w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--1024x1536.webp 1024w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--1365x2048.webp 1365w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--293x440.webp 293w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal-.webp 1400w" sizes="auto, (max-width: 683px) 100vw, 683px">\<img decoding="async" width="683" height="1024" data-attachment-id="197919" data-permalink="https://revistaogrito.com/fabio-leal-o-faz-tudo-queer/fabio-leal/" data-orig-file="https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal-.webp" data-orig-size="1400,2100" data-comments-opened="0" data-image-title="fabio leal" data-image-description="" data-image-caption="&lt;p&gt;O diretor pernambucano Fábio Leal. (Divulgação)&lt;/p&gt; " data-large-file="https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--683x1024.webp" src="https://controle.revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--683x1024.webp" alt="fabio leal" class="wp-image-197919" srcset="https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--683x1024.webp 683w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--200x300.webp 200w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--67x100.webp 67w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--770x1155.webp 770w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--1024x1536.webp 1024w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--1365x2048.webp 1365w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal--293x440.webp 293w, https://revistaogrito.com/wp-content/uploads/2025/10/fabio-leal-.webp 1400w" sizes="(max-width: 683px) 100vw, 683px" /\>O diretor pernambucano Fábio Leal: “as pessoas estão se encontrando cada vez menos”. (Divulgação)
+
+Em paralelo a isso, estamos sendo bombardeados todos os dias com previsões de fim do mundo, e o filme entra na gangorra de ansiedades geradas por esse excesso de possibilidades de fim, esse **eterno pré-fim do mundo**. Daí veio a vontade de filmar uma dessas previsões pela perspectiva pessoal, e não do apocalipse em si: o que a proximidade do fim revela de singular em cada pessoa?
+
+“Para mim, o verdadeiro fim do mundo é esse, a gente perdendo a melhor coisa da vida, que é o contato com o outro, ser transformado pelo outro. Se a gente tá totalmente viciado no esperado e, ao mesmo tempo, consumindo o fim do mundo, a gente produz a aceleração dele. E, se o mundo de fato irá acabar em breve, o que a gente deveria estar fazendo é o oposto disso: é aproveitar a vida, as pessoas. Mas a gente tá cada vez com mais raiva, e curtindo essa raiva sozinho, viciado no celular.”
+
+* **Leia mais: [Compaz Dom Hélder Câmara recebe a FLUP PE 2026](https://revistaogrito.com/compaz-dom-helder-camara-recebe-a-flup-pe-2026/)**
+
+Sobre as expectativas para o festival, o diretor diz que prefere abraçar o inesperado e não pensar muito, apenas espera que o humor brasileiro, pernambucano, seja entendido pela plateia internacional. Para ele, “Rotterdam é um festival que sempre me interessa muito, porque tenho achado que mesmo dentro do circuito de festivais, os filmes têm se parecido muito e entrado numa certa fórmula. E acho que Rotterdam é um festival que abriga muita coisa diferente mesmo, muita coisa autêntica, filmes mais baratos, filmes mais arriscados, filmes menos comerciais. E isso me instiga nesse momento.”
+
+A 56ª edição do Festival de Roterdã está marcada para **28 de janeiro a 7 de fevereiro de 2027**.
+
+* [Um papo com João Pinheiro, autor da HQ “Os Cães”: “o hip hop trouxe dignidade para vidas tidas como ordinárias”](https://revistaogrito.com/um-papo-com-joao-pinheiro-autor-da-hq-os-caes-o-hip-hop-trouxe-dignidade-para-vidas-tidas-como-ordinarias/)
+* [Fábio Leal leva sua pornochanchada triste ao Festival de Roterdã](https://revistaogrito.com/fabio-leal-leva-sua-pornochanchada-triste-ao-festival-de-roterda/)
+* [Marcelino Freire: “eu não esqueço da poesia”](https://revistaogrito.com/marcelino-freire-eu-nao-esqueco-da-poesia/)
+* [Livro sobre a trajetória da Maumau Galeria é obra-chave para quem quer conhecer a arte contemporânea independente no Recife](https://revistaogrito.com/livro-sobre-a-trajetoria-da-maumau-galeria-e-obra-chave-para-quem-quer-conhecer-a-arte-contemporanea-independente-no-recife/)
+* [Fernanda Abreu estreia no Coquetel Molotov com o show que celebra seu legado na música pop BR](https://revistaogrito.com/fernanda-abreu-estreia-no-coquetel-molotov-com-o-show-que-celebra-seu-legado-na-musica-pop-br/)
+
+O post [Fábio Leal leva sua pornochanchada triste ao Festival de Roterdã](https://revistaogrito.com/fabio-leal-leva-sua-pornochanchada-triste-ao-festival-de-roterda/) apareceu primeiro em [Revista O Grito! — Jornalismo cultural que fala de tudo](https://revistaogrito.com).
